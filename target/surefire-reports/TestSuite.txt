@@ -1,0 +1,51 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 35, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 668.0 s <<< FAILURE! -- in TestSuite
+TestRunner.TestRunner.runScenario["Validate Personal Information Fields with invalid data", "Hotel Booking – Input Format Validation"](2) -- Time elapsed: 10.16 s <<< FAILURE!
+org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"css selector","selector":"#name\-error"}
+  (Session info: chrome=139.0.7258.127)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f319e55e740465aca32c3532f113d4bd, findElement {using=id, value=name-error}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.127, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\kumar\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50340}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50340/devtoo..., se:cdpVersion: 139.0.7258.127, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f319e55e740465aca32c3532f113d4bd
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.isDisplayed(Unknown Source)
+	at Stepdefinitions.HotelBookingInputFormatSteps.user_enters_first_name_and_last_name(HotelBookingInputFormatSteps.java:53)
+	at ✽.the user enters first name "123" and last name "456" are "invalid"(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:5)
+
+TestRunner.TestRunner.runScenario["Check for valid and invalid phone number format", "Hotel Booking – Input Format Validation"](4) -- Time elapsed: 45.59 s <<< FAILURE!
+java.lang.AssertionError: BUG FOUND: The phone number error message element could not be found. The form likely submitted incorrectly.
+	at org.testng.Assert.fail(Assert.java:111)
+	at Stepdefinitions.HotelBookingInputFormatSteps.the_phone_number_validation_should_be(HotelBookingInputFormatSteps.java:102)
+	at ✽.the phone number validation should be "invalid"(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:18)
+
+TestRunner.DataDriven_TestRunner.runScenario["Testing Hotel Booking Form for Invalid Data", "Data Driven Testing for Hotel Booking Form"](2) -- Time elapsed: 10.95 s <<< FAILURE!
+java.lang.AssertionError: 
+The following asserts failed:
+	BUG: Invalid email accepted expected [false] but found [true],
+	BUG: Invalid email accepted expected [false] but found [true]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at Stepdefinitions.DataDriven_HotelBookingSteps.validate_the_hotel_result_table(DataDriven_HotelBookingSteps.java:159)
+	at ✽.Validate the Hotel result table(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/DataDriven_Features/HotelBooking.feature:11)
+

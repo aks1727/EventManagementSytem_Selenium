@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Suite" class="navigator-link">
+              <span class="suite-name border-failed">Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
+                    <span>E:\Projects\TestingProjects\EventManagementSystem_Selenium\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Suite" class="navigator-link ">
+                    <span class="test-stats">2 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Suite" class="navigator-link ">
+                    <span>1 group</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">35 methods, 3 failed,   32 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check for valid and invalid phone number format&quot;, &quot;Hotel Booking – Input Format Validation&quot;)">runScenario("Check for valid and invalid phone number format", "Hotel Booking – Input Format Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate Personal Information Fields with invalid data&quot;, &quot;Hotel Booking – Input Format Validation&quot;)">runScenario("Validate Personal Information Fields with invalid data", "Hotel Booking – Input Format Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.DataDriven_TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Testing Hotel Booking Form for Invalid Data&quot;, &quot;Data Driven Testing for Hotel Booking Form&quot;)">runScenario("Testing Hotel Booking Form for Invalid Data", "Data Driven Testing for Hotel Booking Form")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods passed suite-Suite"> (hide)</a> <!-- hide-methods passed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate Personal Information Fields with invalid data&quot;, &quot;Hotel Booking – Input Format Validation&quot;)">runScenario("Validate Personal Information Fields with invalid data", "Hotel Booking – Input Format Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check for valid and invalid phone number format&quot;, &quot;Hotel Booking – Input Format Validation&quot;)">runScenario("Check for valid and invalid phone number format", "Hotel Booking – Input Format Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation an...)">runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation an...)">runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation an...)">runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation an...)">runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation an...)">runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.DataDriven_TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Testing Hotel Booking Form for Valid Data&quot;, &quot;Data Driven Testing for Hotel Booking Form&quot;)">runScenario("Testing Hotel Booking Form for Valid Data", "Data Driven Testing for Hotel Booking Form")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestRunner.DataDriven_TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Testing Ticket Booking Form with valid data&quot;, &quot;Data Driven Testing for Ticket Booking Form&quot;)">runScenario("Testing Ticket Booking Form with valid data", "Data Driven Testing for Ticket Booking Form")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">TestRunner.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check for valid and invalid phone number format&quot;, &quot;Hotel Booking – Input Format Validation&quot;)">
+                  </a> <!-- runScenario("Check for valid and invalid phone number format", "Hotel Booking – Input Format Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check for valid and invalid phone number format","Hotel Booking – Input Format Validation")</span>
+                  <div class="stack-trace">java.lang.AssertionError: BUG FOUND: The phone number error message element could not be found. The form likely submitted incorrectly.
+	at Stepdefinitions.HotelBookingInputFormatSteps.the_phone_number_validation_should_be(HotelBookingInputFormatSteps.java:102)
+	at ✽.the phone number validation should be &quot;invalid&quot;(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:18)
+... Removed 1 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate Personal Information Fields with invalid data&quot;, &quot;Hotel Booking – Input Format Validation&quot;)">
+                  </a> <!-- runScenario("Validate Personal Information Fields with invalid data", "Hotel Booking – Input Format Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate Personal Information Fields with invalid data","Hotel Booking – Input Format Validation")</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#name\-error&quot;}
+  (Session info: chrome=139.0.7258.127)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.34.0&apos;, revision: &apos;707dcb4246*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;23.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f319e55e740465aca32c3532f113d4bd, findElement {using=id, value=name-error}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.127, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\kumar\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50340}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50340/devtoo..., se:cdpVersion: 139.0.7258.127, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f319e55e740465aca32c3532f113d4bd
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.isDisplayed(Unknown Source)
+	at Stepdefinitions.HotelBookingInputFormatSteps.user_enters_first_name_and_last_name(HotelBookingInputFormatSteps.java:53)
+	at ✽.the user enters first name &quot;123&quot; and last name &quot;456&quot; are &quot;invalid&quot;(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:5)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">TestRunner.DataDriven_TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Testing Hotel Booking Form for Invalid Data&quot;, &quot;Data Driven Testing for Hotel Booking Form&quot;)">
+                  </a> <!-- runScenario("Testing Hotel Booking Form for Invalid Data", "Data Driven Testing for Hotel Booking Form") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Testing Hotel Booking Form for Invalid Data","Data Driven Testing for Hotel Booking Form")</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	BUG: Invalid email accepted expected [false] but found [true],
+	BUG: Invalid email accepted expected [false] but found [true]
+	at Stepdefinitions.DataDriven_HotelBookingSteps.validate_the_hotel_result_table(DataDriven_HotelBookingSteps.java:159)
+	at ✽.Validate the Hotel result table(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/DataDriven_Features/HotelBooking.feature:11)
+... Removed 2 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">TestRunner.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate Personal Information Fields with invalid data&quot;, &quot;Hotel Booking – Input Format Validation&quot;)">
+                  </a> <!-- runScenario("Validate Personal Information Fields with invalid data", "Hotel Booking – Input Format Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate Personal Information Fields with invalid data","Hotel Booking – Input Format Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">
+                  </a> <!-- runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate visibility of required fields on Hotel Booking page","Hotel Booking – Mandatory Field Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check for valid and invalid phone number format&quot;, &quot;Hotel Booking – Input Format Validation&quot;)">
+                  </a> <!-- runScenario("Check for valid and invalid phone number format", "Hotel Booking – Input Format Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check for valid and invalid phone number format","Hotel Booking – Input Format Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation an...)">
+                  </a> <!-- runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate required Booking Fields with invalid or blank data","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">
+                  </a> <!-- runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate visibility of required fields on Hotel Booking page","Hotel Booking – Mandatory Field Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation an...)">
+                  </a> <!-- runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate required Booking Fields with invalid or blank data","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">
+                  </a> <!-- runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate visibility of required fields on Hotel Booking page","Hotel Booking – Mandatory Field Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">
+                  </a> <!-- runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate visibility of required fields on Hotel Booking page","Hotel Booking – Mandatory Field Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">
+                  </a> <!-- runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate visibility of required fields on Hotel Booking page","Hotel Booking – Mandatory Field Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">
+                  </a> <!-- runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate visibility of required fields on Hotel Booking page","Hotel Booking – Mandatory Field Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation an...)">
+                  </a> <!-- runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate required Booking Fields with invalid or blank data","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">
+                  </a> <!-- runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate visibility of required fields on Hotel Booking page","Hotel Booking – Mandatory Field Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">
+                  </a> <!-- runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate visibility of required fields on Hotel Booking page","Hotel Booking – Mandatory Field Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">
+                  </a> <!-- runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate visibility of required fields on Hotel Booking page","Hotel Booking – Mandatory Field Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and...)">
+                  </a> <!-- runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Check if all fields are present on the Ticket Booking form","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation an...)">
+                  </a> <!-- runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate required Booking Fields with invalid or blank data","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Val...)">
+                  </a> <!-- runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate visibility of required fields on Hotel Booking page","Hotel Booking – Mandatory Field Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation an...)">
+                  </a> <!-- runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate required Booking Fields with invalid or blank data","Ticket Booking – Field Validation and Data Format")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">TestRunner.DataDriven_TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Testing Hotel Booking Form for Valid Data&quot;, &quot;Data Driven Testing for Hotel Booking Form&quot;)">
+                  </a> <!-- runScenario("Testing Hotel Booking Form for Valid Data", "Data Driven Testing for Hotel Booking Form") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Testing Hotel Booking Form for Valid Data","Data Driven Testing for Hotel Booking Form")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Testing Ticket Booking Form with valid data&quot;, &quot;Data Driven Testing for Ticket Booking Form&quot;)">
+                  </a> <!-- runScenario("Testing Ticket Booking Form with valid data", "Data Driven Testing for Ticket Booking Form") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Testing Ticket Booking Form with valid data","Data Driven Testing for Ticket Booking Form")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+        </div> <!-- panel Suite -->
+        <div panel-name="test-xml-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">E:\Projects\TestingProjects\EventManagementSystem_Selenium\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;TestRunner.TestRunner&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;DataDrivenTest&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;TestRunner.DataDriven_TestRunner&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- DataDrivenTest --&gt;
+&lt;/suite&gt; &lt;!-- Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Test (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">DataDrivenTest (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">cucumber</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">runScenario</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Suite');
+function tableData_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(35);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'runScenario')
+data.setCell(0, 2, 'TestRunner.TestRunner')
+data.setCell(0, 3, 53779);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'runScenario')
+data.setCell(1, 2, 'TestRunner.TestRunner')
+data.setCell(1, 3, 45586);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'runScenario')
+data.setCell(2, 2, 'TestRunner.DataDriven_TestRunner')
+data.setCell(2, 3, 45044);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'runScenario')
+data.setCell(3, 2, 'TestRunner.TestRunner')
+data.setCell(3, 3, 44991);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'runScenario')
+data.setCell(4, 2, 'TestRunner.TestRunner')
+data.setCell(4, 3, 44149);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'runScenario')
+data.setCell(5, 2, 'TestRunner.TestRunner')
+data.setCell(5, 3, 42610);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'runScenario')
+data.setCell(6, 2, 'TestRunner.TestRunner')
+data.setCell(6, 3, 42456);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'runScenario')
+data.setCell(7, 2, 'TestRunner.TestRunner')
+data.setCell(7, 3, 42248);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'runScenario')
+data.setCell(8, 2, 'TestRunner.TestRunner')
+data.setCell(8, 3, 42196);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'runScenario')
+data.setCell(9, 2, 'TestRunner.TestRunner')
+data.setCell(9, 3, 42166);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'runScenario')
+data.setCell(10, 2, 'TestRunner.TestRunner')
+data.setCell(10, 3, 42134);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'runScenario')
+data.setCell(11, 2, 'TestRunner.DataDriven_TestRunner')
+data.setCell(11, 3, 10950);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'runScenario')
+data.setCell(12, 2, 'TestRunner.DataDriven_TestRunner')
+data.setCell(12, 3, 10405);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'runScenario')
+data.setCell(13, 2, 'TestRunner.TestRunner')
+data.setCell(13, 3, 10171);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'runScenario')
+data.setCell(14, 2, 'TestRunner.TestRunner')
+data.setCell(14, 3, 9731);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'runScenario')
+data.setCell(15, 2, 'TestRunner.TestRunner')
+data.setCell(15, 3, 8044);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'runScenario')
+data.setCell(16, 2, 'TestRunner.TestRunner')
+data.setCell(16, 3, 7579);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'runScenario')
+data.setCell(17, 2, 'TestRunner.TestRunner')
+data.setCell(17, 3, 7534);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'runScenario')
+data.setCell(18, 2, 'TestRunner.TestRunner')
+data.setCell(18, 3, 7413);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'runScenario')
+data.setCell(19, 2, 'TestRunner.TestRunner')
+data.setCell(19, 3, 7398);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'runScenario')
+data.setCell(20, 2, 'TestRunner.TestRunner')
+data.setCell(20, 3, 7241);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'runScenario')
+data.setCell(21, 2, 'TestRunner.TestRunner')
+data.setCell(21, 3, 7020);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'runScenario')
+data.setCell(22, 2, 'TestRunner.TestRunner')
+data.setCell(22, 3, 6757);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'runScenario')
+data.setCell(23, 2, 'TestRunner.TestRunner')
+data.setCell(23, 3, 6712);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'runScenario')
+data.setCell(24, 2, 'TestRunner.TestRunner')
+data.setCell(24, 3, 6668);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'runScenario')
+data.setCell(25, 2, 'TestRunner.TestRunner')
+data.setCell(25, 3, 6645);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'runScenario')
+data.setCell(26, 2, 'TestRunner.TestRunner')
+data.setCell(26, 3, 6622);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'runScenario')
+data.setCell(27, 2, 'TestRunner.TestRunner')
+data.setCell(27, 3, 6609);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'runScenario')
+data.setCell(28, 2, 'TestRunner.TestRunner')
+data.setCell(28, 3, 6562);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'runScenario')
+data.setCell(29, 2, 'TestRunner.TestRunner')
+data.setCell(29, 3, 6559);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'runScenario')
+data.setCell(30, 2, 'TestRunner.TestRunner')
+data.setCell(30, 3, 6535);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'runScenario')
+data.setCell(31, 2, 'TestRunner.TestRunner')
+data.setCell(31, 3, 6511);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'runScenario')
+data.setCell(32, 2, 'TestRunner.TestRunner')
+data.setCell(32, 3, 6487);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'runScenario')
+data.setCell(33, 2, 'TestRunner.TestRunner')
+data.setCell(33, 3, 6484);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'runScenario')
+data.setCell(34, 2, 'TestRunner.TestRunner')
+data.setCell(34, 3, 6466);
+window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 11 minutes</span>
+              <div id="times-div-Suite">
+              </div> <!-- times-div-Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">TestRunner.TestRunner</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@6722f81a)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate Personal Information Fields with invalid data", "Hotel Booking – Input Format Validation")</span>
+                <span class="method-start">557 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Validate Personal Information Fields with invalid data", "Hotel Booking – Input Format Validation")</span>
+                <span class="method-start">10301 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check for valid and invalid phone number format", "Hotel Booking – Input Format Validation")</span>
+                <span class="method-start">20485 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Check for valid and invalid phone number format", "Hotel Booking – Input Format Validation")</span>
+                <span class="method-start">28064 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</span>
+                <span class="method-start">73653 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</span>
+                <span class="method-start">81067 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</span>
+                <span class="method-start">123341 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</span>
+                <span class="method-start">130099 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</span>
+                <span class="method-start">172266 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</span>
+                <span class="method-start">214463 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</span>
+                <span class="method-start">221178 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</span>
+                <span class="method-start">227689 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</span>
+                <span class="method-start">234156 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate visibility of required fields on Hotel Booking page", "Hotel Booking – Mandatory Field Val...)</span>
+                <span class="method-start">240832 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">248367 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">255017 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">261629 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">304087 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">310623 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">364430 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">409422 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">452033 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">458517 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">465004 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">471566 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">513702 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Check if all fields are present on the Ticket Booking form", "Ticket Booking – Field Validation and...)</span>
+                <span class="method-start">520262 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...)</span>
+                <span class="method-start">526885 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...)</span>
+                <span class="method-start">534285 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...)</span>
+                <span class="method-start">541527 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...)</span>
+                <span class="method-start">548549 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate required Booking Fields with invalid or blank data", "Ticket Booking – Field Validation an...)</span>
+                <span class="method-start">592706 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">600762 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">TestRunner.DataDriven_TestRunner</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@4a9a0d9d)</span>
+                <span class="method-start">600881 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Testing Hotel Booking Form for Valid Data", "Data Driven Testing for Hotel Booking Form")</span>
+                <span class="method-start">600935 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Testing Hotel Booking Form for Invalid Data", "Data Driven Testing for Hotel Booking Form")</span>
+                <span class="method-start">611351 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Testing Ticket Booking Form with valid data", "Data Driven Testing for Ticket Booking Form")</span>
+                <span class="method-start">622303 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">667348 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

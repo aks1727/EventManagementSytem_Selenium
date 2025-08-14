@@ -1,0 +1,542 @@
+2025-08-14 22:50:29 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:50:29 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:50:29 [main] INFO  Utilities.ReusableFunctions - enterText(): 'John' entered in: First Name
+2025-08-14 22:50:29 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Doe' entered in: Last Name
+2025-08-14 22:50:29 [main] INFO  BaseClass.LibraryClass - entered first name and last name executed
+2025-08-14 22:50:29 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-14 22:50:29 [main] INFO  BaseClass.LibraryClass - submits the form executed
+2025-08-14 22:50:29 [main] INFO  BaseClass.LibraryClass - verify invalid name error executed
+2025-08-14 22:50:30 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:51:12 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:51:12 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:51:12 [main] INFO  Utilities.ReusableFunctions - enterText(): '123' entered in: First Name
+2025-08-14 22:51:12 [main] INFO  Utilities.ReusableFunctions - enterText(): '456' entered in: Last Name
+2025-08-14 22:51:12 [main] ERROR BaseClass.LibraryClass - BUG: Invalid name accepted
+2025-08-14 22:51:13 [main] INFO  BaseClass.LibraryClass - Screenshot saved: E:\Projects\TestingProjects\EventManagementSystem_Selenium/target/screenshots/Validate Personal Information Fields with invalid data_20250814_225112.png
+2025-08-14 22:51:13 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:51:55 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:51:55 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:51:56 [main] INFO  Utilities.ReusableFunctions - enterText(): '9876543210' entered in: Phone Number
+2025-08-14 22:51:56 [main] INFO  BaseClass.LibraryClass - phone number entered method executed
+2025-08-14 22:51:56 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-14 22:51:56 [main] INFO  BaseClass.LibraryClass - submits the form executed
+2025-08-14 22:51:56 [main] INFO  BaseClass.LibraryClass - The error is not present
+2025-08-14 22:51:56 [main] ERROR BaseClass.LibraryClass - BUG: An error message was displayed for a VALID phone number.
+2025-08-14 22:51:56 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:52:03 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:52:03 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:52:03 [main] INFO  Utilities.ReusableFunctions - enterText(): 'abce123' entered in: Phone Number
+2025-08-14 22:52:03 [main] INFO  BaseClass.LibraryClass - phone number entered method executed
+2025-08-14 22:52:03 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-14 22:52:03 [main] INFO  BaseClass.LibraryClass - submits the form executed
+2025-08-14 22:52:03 [main] ERROR BaseClass.LibraryClass - BUG FOUND: No validation message appeared for an invalid phone number.
+2025-08-14 22:52:04 [main] INFO  BaseClass.LibraryClass - Screenshot saved: E:\Projects\TestingProjects\EventManagementSystem_Selenium/target/screenshots/Check for valid and invalid phone number format_20250814_225204.png
+2025-08-14 22:52:04 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:52:10 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:52:10 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:52:10 [main] INFO  Utilities.ReusableFunctions -  Element visible: First Name
+2025-08-14 22:52:11 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:52:17 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:52:17 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:52:17 [main] INFO  Utilities.ReusableFunctions -  Element visible: Last Name
+2025-08-14 22:52:17 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:52:59 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:52:59 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:52:59 [main] INFO  Utilities.ReusableFunctions -  Element visible: Email
+2025-08-14 22:52:59 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:53:05 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:53:05 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:53:05 [main] INFO  Utilities.ReusableFunctions -  Element visible: Phone
+2025-08-14 22:53:05 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:53:47 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:53:47 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:53:47 [main] INFO  Utilities.ReusableFunctions -  Element visible: Room Type
+2025-08-14 22:53:47 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:53:53 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:53:53 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:53:53 [main] INFO  Utilities.ReusableFunctions -  Element visible: Number of Guests
+2025-08-14 22:53:53 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:53:59 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:54:00 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:54:00 [main] INFO  Utilities.ReusableFunctions -  Element visible: Check-in Date
+2025-08-14 22:54:00 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:54:42 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:54:42 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:54:42 [main] INFO  Utilities.ReusableFunctions -  Element visible: Check-out Date
+2025-08-14 22:54:42 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:54:48 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:54:48 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:54:48 [main] INFO  Utilities.ReusableFunctions -  Element visible: Price/Night
+2025-08-14 22:54:48 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:54:54 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:54:54 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:54:54 [main] INFO  Utilities.ReusableFunctions -  Element visible: Free Pickup
+2025-08-14 22:54:54 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:54:55 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:55:00 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:55:00 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:55:00 [main] INFO  Utilities.ReusableFunctions -  Element visible: From
+2025-08-14 22:55:01 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:55:01 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:55:07 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:55:07 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:55:07 [main] INFO  Utilities.ReusableFunctions -  Element visible: To
+2025-08-14 22:55:07 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:55:08 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:55:48 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:55:48 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:55:48 [main] INFO  Utilities.ReusableFunctions -  Element visible: Boarding Point
+2025-08-14 22:55:49 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:55:49 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:55:55 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:55:55 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:55:55 [main] INFO  Utilities.ReusableFunctions -  Element visible: Dropping Point
+2025-08-14 22:55:55 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:55:57 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:56:03 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:56:03 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:56:03 [main] INFO  Utilities.ReusableFunctions -  Element visible: Date
+2025-08-14 22:56:03 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:56:04 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:56:07 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:56:09 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:56:09 [main] INFO  Utilities.ReusableFunctions -  Element visible: Time
+2025-08-14 22:56:10 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:56:11 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:56:16 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:56:16 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:56:16 [main] INFO  Utilities.ReusableFunctions -  Element visible: Bus Type
+2025-08-14 22:56:16 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:56:17 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:56:20 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:56:58 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:56:58 [main] INFO  Utilities.ReusableFunctions -  Element visible: Name
+2025-08-14 22:56:59 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:57:01 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:57:43 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:57:43 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:57:43 [main] INFO  Utilities.ReusableFunctions -  Element visible: Phone
+2025-08-14 22:57:43 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:57:44 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:57:49 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:57:49 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:57:49 [main] INFO  Utilities.ReusableFunctions -  Element visible: Gender - Male
+2025-08-14 22:57:49 [main] INFO  Utilities.ReusableFunctions -  Element visible: Gender - Female
+2025-08-14 22:57:49 [main] INFO  Utilities.ReusableFunctions -  Element visible: Gender - Other
+2025-08-14 22:57:50 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:57:51 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:57:57 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:57:57 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:57:57 [main] INFO  Utilities.ReusableFunctions -  Element visible: Country
+2025-08-14 22:57:58 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:57:58 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:58:07 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:58:07 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:58:07 [main] INFO  Utilities.ReusableFunctions -  Element visible: Address
+2025-08-14 22:58:07 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:58:08 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:58:14 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:58:14 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 22:58:14 [main] INFO  Utilities.ReusableFunctions -  Element visible: Submit
+2025-08-14 22:58:14 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:58:15 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:58:15 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:58:16 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:58:16 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:58:17 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:58:17 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:58:18 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:58:22 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:58:22 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:58:23 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:58:23 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:58:24 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:58:24 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:58:25 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:58:25 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:58:27 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:58:27 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:58:29 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:58:29 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:58:30 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 22:58:30 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:58:30 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:58:54 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:58:54 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:58:54 [main] INFO  Utilities.ReusableFunctions - enterText(): 'John' entered in: First Name
+2025-08-14 22:58:54 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Doe' entered in: Last Name
+2025-08-14 22:58:54 [main] INFO  BaseClass.LibraryClass - entered first name and last name executed
+2025-08-14 22:58:54 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-14 22:58:54 [main] INFO  BaseClass.LibraryClass - submits the form executed
+2025-08-14 22:58:54 [main] INFO  BaseClass.LibraryClass - verify invalid name error executed
+2025-08-14 22:58:55 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:59:02 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:59:02 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:59:04 [main] INFO  Utilities.ReusableFunctions - enterText(): '123' entered in: First Name
+2025-08-14 22:59:04 [main] INFO  Utilities.ReusableFunctions - enterText(): '456' entered in: Last Name
+2025-08-14 22:59:04 [main] ERROR BaseClass.LibraryClass - BUG: Invalid name accepted
+2025-08-14 22:59:05 [main] INFO  BaseClass.LibraryClass - Screenshot saved: E:\Projects\TestingProjects\EventManagementSystem_Selenium/target/screenshots/Validate Personal Information Fields with invalid data_20250814_225905.png
+2025-08-14 22:59:06 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:59:12 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:59:12 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:59:13 [main] INFO  Utilities.ReusableFunctions - enterText(): '9876543210' entered in: Phone Number
+2025-08-14 22:59:13 [main] INFO  BaseClass.LibraryClass - phone number entered method executed
+2025-08-14 22:59:13 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-14 22:59:13 [main] INFO  BaseClass.LibraryClass - submits the form executed
+2025-08-14 22:59:13 [main] INFO  BaseClass.LibraryClass - The error is not present
+2025-08-14 22:59:13 [main] ERROR BaseClass.LibraryClass - BUG: An error message was displayed for a VALID phone number.
+2025-08-14 22:59:13 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 22:59:56 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 22:59:56 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 22:59:56 [main] INFO  Utilities.ReusableFunctions - enterText(): 'abce123' entered in: Phone Number
+2025-08-14 22:59:56 [main] INFO  BaseClass.LibraryClass - phone number entered method executed
+2025-08-14 22:59:56 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-14 22:59:56 [main] INFO  BaseClass.LibraryClass - submits the form executed
+2025-08-14 22:59:57 [main] ERROR BaseClass.LibraryClass - BUG FOUND: No validation message appeared for an invalid phone number.
+2025-08-14 22:59:58 [main] INFO  BaseClass.LibraryClass - Screenshot saved: E:\Projects\TestingProjects\EventManagementSystem_Selenium/target/screenshots/Check for valid and invalid phone number format_20250814_225958.png
+2025-08-14 22:59:59 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:00:05 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:00:05 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 23:00:06 [main] INFO  Utilities.ReusableFunctions -  Element visible: First Name
+2025-08-14 23:00:06 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:00:48 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:00:48 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 23:00:48 [main] INFO  Utilities.ReusableFunctions -  Element visible: Last Name
+2025-08-14 23:00:48 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:00:55 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:00:55 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 23:00:55 [main] INFO  Utilities.ReusableFunctions -  Element visible: Email
+2025-08-14 23:00:55 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:01:37 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:01:37 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 23:01:37 [main] INFO  Utilities.ReusableFunctions -  Element visible: Phone
+2025-08-14 23:01:37 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:02:19 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:02:19 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 23:02:19 [main] INFO  Utilities.ReusableFunctions -  Element visible: Room Type
+2025-08-14 23:02:20 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:02:26 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:02:26 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 23:02:26 [main] INFO  Utilities.ReusableFunctions -  Element visible: Number of Guests
+2025-08-14 23:02:26 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:02:33 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:02:33 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 23:02:33 [main] INFO  Utilities.ReusableFunctions -  Element visible: Check-in Date
+2025-08-14 23:02:33 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:02:39 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:02:39 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 23:02:39 [main] INFO  Utilities.ReusableFunctions -  Element visible: Check-out Date
+2025-08-14 23:02:39 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:02:46 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:02:46 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 23:02:46 [main] INFO  Utilities.ReusableFunctions -  Element visible: Price/Night
+2025-08-14 23:02:46 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:02:53 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:02:53 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 23:02:53 [main] INFO  Utilities.ReusableFunctions -  Element visible: Free Pickup
+2025-08-14 23:02:53 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:02:55 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:03:00 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:03:00 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:03:00 [main] INFO  Utilities.ReusableFunctions -  Element visible: From
+2025-08-14 23:03:00 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:03:01 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:03:06 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:03:06 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:03:06 [main] INFO  Utilities.ReusableFunctions -  Element visible: To
+2025-08-14 23:03:07 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:03:08 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:03:49 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:03:49 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:03:49 [main] INFO  Utilities.ReusableFunctions -  Element visible: Boarding Point
+2025-08-14 23:03:49 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:03:50 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:03:55 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:03:55 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:03:55 [main] INFO  Utilities.ReusableFunctions -  Element visible: Dropping Point
+2025-08-14 23:03:56 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:03:57 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:04:49 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:04:49 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:04:49 [main] INFO  Utilities.ReusableFunctions -  Element visible: Date
+2025-08-14 23:04:49 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:04:51 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:05:34 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:05:34 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:05:34 [main] INFO  Utilities.ReusableFunctions -  Element visible: Time
+2025-08-14 23:05:35 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:05:36 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:06:17 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:06:17 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:06:17 [main] INFO  Utilities.ReusableFunctions -  Element visible: Bus Type
+2025-08-14 23:06:17 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:06:18 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:06:23 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:06:23 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:06:23 [main] INFO  Utilities.ReusableFunctions -  Element visible: Name
+2025-08-14 23:06:24 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:06:25 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:06:30 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:06:30 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:06:30 [main] INFO  Utilities.ReusableFunctions -  Element visible: Phone
+2025-08-14 23:06:30 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:06:31 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:06:36 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:06:36 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:06:36 [main] INFO  Utilities.ReusableFunctions -  Element visible: Gender - Male
+2025-08-14 23:06:36 [main] INFO  Utilities.ReusableFunctions -  Element visible: Gender - Female
+2025-08-14 23:06:36 [main] INFO  Utilities.ReusableFunctions -  Element visible: Gender - Other
+2025-08-14 23:06:37 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:06:38 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:07:19 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:07:19 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:07:19 [main] INFO  Utilities.ReusableFunctions -  Element visible: Country
+2025-08-14 23:07:19 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:07:20 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:07:25 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:07:25 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:07:25 [main] INFO  Utilities.ReusableFunctions -  Element visible: Address
+2025-08-14 23:07:25 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:07:26 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:07:32 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:07:32 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:07:32 [main] INFO  Utilities.ReusableFunctions -  Element visible: Submit
+2025-08-14 23:07:32 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:07:33 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:07:38 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:07:38 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:07:38 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '' in field.
+2025-08-14 23:07:38 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Bhopal' in field.
+2025-08-14 23:07:39 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'BusStop1' in field.
+2025-08-14 23:07:39 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Stop2' in field.
+2025-08-14 23:07:39 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '2024-01-01' in field.
+2025-08-14 23:07:39 [main] INFO  BaseClass.LibraryClass - invalid data aand blank data method executed
+2025-08-14 23:07:39 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+2025-08-14 23:07:39 [main] INFO  BaseClass.LibraryClass - submit ticket booking form executed
+2025-08-14 23:07:39 [main] INFO  BaseClass.LibraryClass - validation error should method executed from ticketbookingsteps
+2025-08-14 23:07:39 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:07:40 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:07:46 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:07:46 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:07:46 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Indore' in field.
+2025-08-14 23:07:46 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '' in field.
+2025-08-14 23:07:46 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'BusStop1' in field.
+2025-08-14 23:07:46 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Stop2' in field.
+2025-08-14 23:07:46 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '2024-01-01' in field.
+2025-08-14 23:07:46 [main] INFO  BaseClass.LibraryClass - invalid data aand blank data method executed
+2025-08-14 23:07:46 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+2025-08-14 23:07:46 [main] INFO  BaseClass.LibraryClass - submit ticket booking form executed
+2025-08-14 23:07:46 [main] INFO  BaseClass.LibraryClass - validation error should method executed from ticketbookingsteps
+2025-08-14 23:07:47 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:07:48 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:07:53 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:07:53 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:07:53 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Ujjain' in field.
+2025-08-14 23:07:53 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Dewas' in field.
+2025-08-14 23:07:53 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '' in field.
+2025-08-14 23:07:53 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Stop2' in field.
+2025-08-14 23:07:53 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '2024-01-01' in field.
+2025-08-14 23:07:53 [main] INFO  BaseClass.LibraryClass - invalid data aand blank data method executed
+2025-08-14 23:07:53 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+2025-08-14 23:07:53 [main] INFO  BaseClass.LibraryClass - submit ticket booking form executed
+2025-08-14 23:07:53 [main] INFO  BaseClass.LibraryClass - validation error should method executed from ticketbookingsteps
+2025-08-14 23:07:54 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:07:55 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:08:36 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:08:36 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:08:36 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Ujjain' in field.
+2025-08-14 23:08:36 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Dewas' in field.
+2025-08-14 23:08:37 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'BusStop1' in field.
+2025-08-14 23:08:37 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '' in field.
+2025-08-14 23:08:37 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '2024-01-01' in field.
+2025-08-14 23:08:37 [main] INFO  BaseClass.LibraryClass - invalid data aand blank data method executed
+2025-08-14 23:08:37 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+2025-08-14 23:08:37 [main] INFO  BaseClass.LibraryClass - submit ticket booking form executed
+2025-08-14 23:08:37 [main] INFO  BaseClass.LibraryClass - validation error should method executed from ticketbookingsteps
+2025-08-14 23:08:38 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:08:40 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:08:45 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:08:45 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:08:45 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Ujjain' in field.
+2025-08-14 23:08:45 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Dewas' in field.
+2025-08-14 23:08:45 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'BusStop1' in field.
+2025-08-14 23:08:45 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Stop2' in field.
+2025-08-14 23:08:45 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '' in field.
+2025-08-14 23:08:45 [main] INFO  BaseClass.LibraryClass - invalid data aand blank data method executed
+2025-08-14 23:08:46 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+2025-08-14 23:08:46 [main] INFO  BaseClass.LibraryClass - submit ticket booking form executed
+2025-08-14 23:08:46 [main] INFO  BaseClass.LibraryClass - validation error should method executed from ticketbookingsteps
+2025-08-14 23:08:46 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:08:52 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:08:52 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 23:08:53 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-08-14 23:08:53 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-08-14 23:08:53 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+2025-08-14 23:08:53 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-08-14 23:08:53 [main] INFO  BaseClass.LibraryClass - Filling form for: {FirstName=Jhon, LastName=Doe, Email=john@sample.com, PhoneNumber=9876543210, Room Type=Deluxe Double Room, Number of Guests=2, Check in Date=8/1/25, Check Out Date=8/5/25, Price/night=2000, Free Pickup=YES, Guest Rating=Excellent, Location=City Center, Your Message=Oahra is a good place, Validation=Valid}
+2025-08-14 23:08:54 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Jhon' entered in: First Name
+2025-08-14 23:08:54 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Doe' entered in: Last Name
+2025-08-14 23:08:54 [main] INFO  Utilities.ReusableFunctions - enterText(): 'john@sample.com' entered in: Email
+2025-08-14 23:08:54 [main] INFO  Utilities.ReusableFunctions - enterText(): '9876543210' entered in: Phone
+2025-08-14 23:08:54 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Deluxe Double Room' in field.
+2025-08-14 23:08:54 [main] INFO  Utilities.ReusableFunctions - enterText(): '2' entered in: Number of Guests
+2025-08-14 23:08:54 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/1/25' entered in: Check-In Date
+2025-08-14 23:08:54 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/5/25' entered in: Check-Out Date
+2025-08-14 23:08:54 [main] INFO  Utilities.ReusableFunctions - chooseFromSlider(): '2000' set in: Price
+2025-08-14 23:08:54 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Pickup Yes
+2025-08-14 23:08:54 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Excellent' in field.
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'City Center' in field.
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Oahra is a good place' entered in: Message
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result First Name: Jhon
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Last Name: Doe
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Email: john@sample.com
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 9876543210
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Guest Count: 2
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-In: 8/1/25
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-Out: 8/5/25
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Price: 2000
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Rating: Excellent
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Location: City Center
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Message: Oahra is a good place
+2025-08-14 23:08:55 [main] INFO  BaseClass.LibraryClass - Filling form for: {FirstName=Sam, LastName=Avan, Email=sam@email.com, PhoneNumber=7894561230, Room Type=Single Room, Number of Guests=1, Check in Date=8/10/25, Check Out Date=8/15/25, Price/night=1000, Free Pickup=YES, Guest Rating=Very Good, Location=City Center, Your Message=Enies lobby is a great arc, Validation=Valid}
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Sam' entered in: First Name
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Avan' entered in: Last Name
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions - enterText(): 'sam@email.com' entered in: Email
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions - enterText(): '7894561230' entered in: Phone
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Single Room' in field.
+2025-08-14 23:08:55 [main] INFO  Utilities.ReusableFunctions - enterText(): '1' entered in: Number of Guests
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/10/25' entered in: Check-In Date
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/15/25' entered in: Check-Out Date
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions - chooseFromSlider(): '1000' set in: Price
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Pickup Yes
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Very Good' in field.
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'City Center' in field.
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Enies lobby is a great arc' entered in: Message
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result First Name: Sam
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Last Name: Avan
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Email: sam@email.com
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 7894561230
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Guest Count: 1
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-In: 8/10/25
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-Out: 8/15/25
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Price: 1000
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Rating: Very Good
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Location: City Center
+2025-08-14 23:08:56 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Message: Enies lobby is a great arc
+2025-08-14 23:08:56 [main] INFO  BaseClass.LibraryClass - Validating result table for: {FirstName=Sam, LastName=Avan, Email=sam@email.com, PhoneNumber=7894561230, Room Type=Single Room, Number of Guests=1, Check in Date=8/10/25, Check Out Date=8/15/25, Price/night=1000, Free Pickup=YES, Guest Rating=Very Good, Location=City Center, Your Message=Enies lobby is a great arc, Validation=Valid}
+2025-08-14 23:08:56 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:09:03 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:09:03 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-14 23:09:03 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-08-14 23:09:03 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-08-14 23:09:03 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+2025-08-14 23:09:03 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-08-14 23:09:03 [main] INFO  BaseClass.LibraryClass - Filling form for: {FirstName=123, LastName=456, Email=asdfasdfasd, PhoneNumber=abcae, Room Type=Deluxe Double Room, Number of Guests=2, Check in Date=8/1/25, Check Out Date=8/5/25, Price/night=2000, Free Pickup=YES, Guest Rating=Excellent, Location=City Center, Your Message=Oahra is a good place, Validation=Invalid}
+2025-08-14 23:09:03 [main] INFO  Utilities.ReusableFunctions - enterText(): '123' entered in: First Name
+2025-08-14 23:09:03 [main] INFO  Utilities.ReusableFunctions - enterText(): '456' entered in: Last Name
+2025-08-14 23:09:03 [main] INFO  Utilities.ReusableFunctions - enterText(): 'asdfasdfasd' entered in: Email
+2025-08-14 23:09:03 [main] INFO  Utilities.ReusableFunctions - enterText(): 'abcae' entered in: Phone
+2025-08-14 23:09:03 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Deluxe Double Room' in field.
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions - enterText(): '2' entered in: Number of Guests
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/1/25' entered in: Check-In Date
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/5/25' entered in: Check-Out Date
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions - chooseFromSlider(): '2000' set in: Price
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Pickup Yes
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Excellent' in field.
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'City Center' in field.
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Oahra is a good place' entered in: Message
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result First Name: 123
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Last Name: 456
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Email: asdfasdfasd
+2025-08-14 23:09:04 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: abcae
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Guest Count: 2
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-In: 8/1/25
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-Out: 8/5/25
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Price: 2000
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Rating: Excellent
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Location: City Center
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Message: Oahra is a good place
+2025-08-14 23:09:05 [main] INFO  BaseClass.LibraryClass - Filling form for: {FirstName=2345, LastName=asf21v, Email=invalidemail, PhoneNumber=23adsfa, Room Type=Single Room, Number of Guests=1, Check in Date=8/10/25, Check Out Date=8/15/25, Price/night=1000, Free Pickup=YES, Guest Rating=Very Good, Location=City Center, Your Message=Enies lobby is a great arc, Validation=Invalid}
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions - enterText(): '2345' entered in: First Name
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions - enterText(): 'asf21v' entered in: Last Name
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions - enterText(): 'invalidemail' entered in: Email
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions - enterText(): '23adsfa' entered in: Phone
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Single Room' in field.
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions - enterText(): '1' entered in: Number of Guests
+2025-08-14 23:09:05 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/10/25' entered in: Check-In Date
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/15/25' entered in: Check-Out Date
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions - chooseFromSlider(): '1000' set in: Price
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Pickup Yes
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Very Good' in field.
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'City Center' in field.
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Enies lobby is a great arc' entered in: Message
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result First Name: 2345
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Last Name: asf21v
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Email: invalidemail
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 23adsfa
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Guest Count: 1
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-In: 8/10/25
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-Out: 8/15/25
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Price: 1000
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Rating: Very Good
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Location: City Center
+2025-08-14 23:09:06 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Message: Enies lobby is a great arc
+2025-08-14 23:09:06 [main] INFO  BaseClass.LibraryClass - Validating result table for: {FirstName=2345, LastName=asf21v, Email=invalidemail, PhoneNumber=23adsfa, Room Type=Single Room, Number of Guests=1, Check in Date=8/10/25, Check Out Date=8/15/25, Price/night=1000, Free Pickup=YES, Guest Rating=Very Good, Location=City Center, Your Message=Enies lobby is a great arc, Validation=Invalid}
+2025-08-14 23:09:07 [main] INFO  BaseClass.LibraryClass - Screenshot saved: E:\Projects\TestingProjects\EventManagementSystem_Selenium/target/screenshots/Testing Hotel Booking Form for Invalid Data_20250814_230907.png
+2025-08-14 23:09:07 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-14 23:09:09 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-14 23:09:49 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-14 23:09:49 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-14 23:09:49 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-08-14 23:09:49 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-08-14 23:09:50 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Bhopal' entered in: From
+2025-08-14 23:09:50 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Indore' entered in: To
+2025-08-14 23:09:50 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Bhopal' entered in: Boarding Point
+2025-08-14 23:09:50 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Indore' entered in: Dropping Point
+2025-08-14 23:09:50 [main] INFO  Utilities.ReusableFunctions - enterText(): '7/22/25' entered in: Date
+2025-08-14 23:09:50 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered '06.00AM' in field.
+2025-08-14 23:09:50 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'AC Seater' in field.
+2025-08-14 23:09:50 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Alice' entered in: Name
+2025-08-14 23:09:50 [main] INFO  Utilities.ReusableFunctions - enterText(): '9876543210' entered in: Phone
+2025-08-14 23:09:50 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Gender Female
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'India' in field.
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions - enterText(): 'MG Road' entered in: Address
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result From: Bhopal
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result To: Indore
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Boarding: Bhopal
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Dropping: Indore
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Date: 7/22/25
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Bus Type: AC Seater
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Name: Alice
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 9876543210
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Country: India
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Address: MG Road
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Karnataka' entered in: From
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Delhi' entered in: To
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Karnataka' entered in: Boarding Point
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Delhi' entered in: Dropping Point
+2025-08-14 23:09:51 [main] INFO  Utilities.ReusableFunctions - enterText(): '7/22/25' entered in: Date
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered '10.00PM' in field.
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'AC Sleeper' in field.
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Ramesh' entered in: Name
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions - enterText(): '7439872570' entered in: Phone
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Gender Male
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'India' in field.
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Kanpur Central' entered in: Address
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result From: Karnataka
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result To: Delhi
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Boarding: Karnataka
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Dropping: Delhi
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Date: 7/22/25
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Bus Type: AC Sleeper
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Name: Ramesh
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 7439872570
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Country: India
+2025-08-14 23:09:52 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Address: Kanpur Central
+2025-08-14 23:09:52 [main] INFO  BaseClass.LibraryClass - Browser closed.

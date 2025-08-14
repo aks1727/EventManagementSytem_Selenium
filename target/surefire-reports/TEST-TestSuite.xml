@@ -1,0 +1,921 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="667.993" tests="35" errors="0" skipped="0" failures="3">
+  <properties>
+    <property name="java.specification.version" value="23"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="E:\Projects\TestingProjects\EventManagementSystem_Selenium\target\test-classes;E:\Projects\TestingProjects\EventManagementSystem_Selenium\target\classes;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-java\4.34.0\selenium-java-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-api\4.34.0\selenium-api-4.34.0.jar;C:\Users\kumar\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.34.0\selenium-chrome-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.34.0\selenium-chromium-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-json\4.34.0\selenium-json-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.34.0\selenium-manager-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v136\4.34.0\selenium-devtools-v136-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.34.0\selenium-devtools-v137-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.34.0\selenium-devtools-v138-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.34.0\selenium-edge-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.34.0\selenium-firefox-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-http\4.34.0\selenium-http-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.34.0\selenium-ie-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.34.0\selenium-remote-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\kumar\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\kumar\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\kumar\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\kumar\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-api\1.51.0\opentelemetry-api-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-context\1.51.0\opentelemetry-context-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.51.0\opentelemetry-exporter-logging-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.51.0\opentelemetry-sdk-common-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.51.0\opentelemetry-sdk-extension-autoconfigure-spi-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.51.0\opentelemetry-sdk-extension-autoconfigure-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.51.0\opentelemetry-sdk-trace-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.51.0\opentelemetry-sdk-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.51.0\opentelemetry-sdk-metrics-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.51.0\opentelemetry-sdk-logs-1.51.0.jar;C:\Users\kumar\.m2\repository\net\bytebuddy\byte-buddy\1.17.6\byte-buddy-1.17.6.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-os\4.34.0\selenium-os-4.34.0.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.34.0\selenium-safari-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-support\4.34.0\selenium-support-4.34.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-java\7.27.0\cucumber-java-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-core\7.27.0\cucumber-core-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-gherkin\7.27.0\cucumber-gherkin-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.27.0\cucumber-gherkin-messages-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\gherkin\33.1.0\gherkin-33.1.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\messages\28.1.0\messages-28.1.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\pretty-formatter\2.0.1\pretty-formatter-2.0.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\query\13.6.0\query-13.6.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\testng-xml-formatter\0.5.0\testng-xml-formatter-0.5.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\tag-expressions\6.1.2\tag-expressions-6.1.2.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-expressions\18.0.1\cucumber-expressions-18.0.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\datatable\7.27.0\datatable-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-plugin\7.27.0\cucumber-plugin-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\docstring\7.27.0\docstring-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\html-formatter\21.13.0\html-formatter-21.13.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\junit-xml-formatter\0.8.0\junit-xml-formatter-0.8.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\kumar\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-testng\7.27.0\cucumber-testng-7.27.0.jar;C:\Users\kumar\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\kumar\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\kumar\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\kumar\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\kumar\.m2\repository\io\github\bonigarcia\webdrivermanager\5.6.2\webdrivermanager-5.6.2.jar;C:\Users\kumar\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\kumar\.m2\repository\com\github\docker-java\docker-java\3.3.4\docker-java-3.3.4.jar;C:\Users\kumar\.m2\repository\com\github\docker-java\docker-java-core\3.3.4\docker-java-core-3.3.4.jar;C:\Users\kumar\.m2\repository\com\github\docker-java\docker-java-api\3.3.4\docker-java-api-3.3.4.jar;C:\Users\kumar\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\kumar\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\kumar\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\kumar\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\kumar\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\kumar\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\kumar\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\kumar\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.4\docker-java-transport-httpclient5-3.3.4.jar;C:\Users\kumar\.m2\repository\com\github\docker-java\docker-java-transport\3.3.4\docker-java-transport-3.3.4.jar;C:\Users\kumar\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\kumar\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-compress\1.24.0\commons-compress-1.24.0.jar;C:\Users\kumar\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\kumar\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\kumar\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\kumar\.m2\repository\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;C:\Users\kumar\.m2\repository\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;C:\Users\kumar\.m2\repository\org\apache\logging\log4j\log4j-slf4j-impl\2.22.1\log4j-slf4j-impl-2.22.1.jar;C:\Users\kumar\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\kumar\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\kumar\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\kumar\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\kumar\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\kumar\.m2\repository\org\apache\poi\poi\5.2.3\poi-5.2.3.jar;C:\Users\kumar\.m2\repository\commons-codec\commons-codec\1.15\commons-codec-1.15.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\kumar\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\kumar\.m2\repository\com\zaxxer\SparseBitSet\1.2\SparseBitSet-1.2.jar;C:\Users\kumar\.m2\repository\org\apache\poi\poi-ooxml\5.2.3\poi-ooxml-5.2.3.jar;C:\Users\kumar\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.3\poi-ooxml-lite-5.2.3.jar;C:\Users\kumar\.m2\repository\com\github\virtuald\curvesapi\1.07\curvesapi-1.07.jar;C:\Users\kumar\.m2\repository\org\apache\xmlbeans\xmlbeans\5.1.1\xmlbeans-5.1.1.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="23"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Users\kumar\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.2.v20250131-0604\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\kumar\AppData\Local\Temp\surefire4979354103151007612\surefirebooter-20250814225844697_3.jar C:\Users\kumar\AppData\Local\Temp\surefire4979354103151007612 2025-08-14T22-58-44_543-jvmRun1 surefire-20250814225844697_1tmp surefire_0-20250814225844697_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="E:\Projects\TestingProjects\EventManagementSystem_Selenium\target\test-classes;E:\Projects\TestingProjects\EventManagementSystem_Selenium\target\classes;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-java\4.34.0\selenium-java-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-api\4.34.0\selenium-api-4.34.0.jar;C:\Users\kumar\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.34.0\selenium-chrome-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.34.0\selenium-chromium-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-json\4.34.0\selenium-json-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.34.0\selenium-manager-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v136\4.34.0\selenium-devtools-v136-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.34.0\selenium-devtools-v137-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.34.0\selenium-devtools-v138-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.34.0\selenium-edge-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.34.0\selenium-firefox-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-http\4.34.0\selenium-http-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.34.0\selenium-ie-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.34.0\selenium-remote-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\kumar\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\kumar\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\kumar\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\kumar\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-api\1.51.0\opentelemetry-api-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-context\1.51.0\opentelemetry-context-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.51.0\opentelemetry-exporter-logging-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.51.0\opentelemetry-sdk-common-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.51.0\opentelemetry-sdk-extension-autoconfigure-spi-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.51.0\opentelemetry-sdk-extension-autoconfigure-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.51.0\opentelemetry-sdk-trace-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.51.0\opentelemetry-sdk-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.51.0\opentelemetry-sdk-metrics-1.51.0.jar;C:\Users\kumar\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.51.0\opentelemetry-sdk-logs-1.51.0.jar;C:\Users\kumar\.m2\repository\net\bytebuddy\byte-buddy\1.17.6\byte-buddy-1.17.6.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-os\4.34.0\selenium-os-4.34.0.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.34.0\selenium-safari-driver-4.34.0.jar;C:\Users\kumar\.m2\repository\org\seleniumhq\selenium\selenium-support\4.34.0\selenium-support-4.34.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-java\7.27.0\cucumber-java-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-core\7.27.0\cucumber-core-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-gherkin\7.27.0\cucumber-gherkin-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.27.0\cucumber-gherkin-messages-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\gherkin\33.1.0\gherkin-33.1.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\messages\28.1.0\messages-28.1.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\pretty-formatter\2.0.1\pretty-formatter-2.0.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\query\13.6.0\query-13.6.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\testng-xml-formatter\0.5.0\testng-xml-formatter-0.5.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\tag-expressions\6.1.2\tag-expressions-6.1.2.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-expressions\18.0.1\cucumber-expressions-18.0.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\datatable\7.27.0\datatable-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-plugin\7.27.0\cucumber-plugin-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\docstring\7.27.0\docstring-7.27.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\html-formatter\21.13.0\html-formatter-21.13.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\junit-xml-formatter\0.8.0\junit-xml-formatter-0.8.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\kumar\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-testng\7.27.0\cucumber-testng-7.27.0.jar;C:\Users\kumar\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\kumar\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\kumar\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\kumar\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\kumar\.m2\repository\io\github\bonigarcia\webdrivermanager\5.6.2\webdrivermanager-5.6.2.jar;C:\Users\kumar\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\kumar\.m2\repository\com\github\docker-java\docker-java\3.3.4\docker-java-3.3.4.jar;C:\Users\kumar\.m2\repository\com\github\docker-java\docker-java-core\3.3.4\docker-java-core-3.3.4.jar;C:\Users\kumar\.m2\repository\com\github\docker-java\docker-java-api\3.3.4\docker-java-api-3.3.4.jar;C:\Users\kumar\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\kumar\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\kumar\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\kumar\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\kumar\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\kumar\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\kumar\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\kumar\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.4\docker-java-transport-httpclient5-3.3.4.jar;C:\Users\kumar\.m2\repository\com\github\docker-java\docker-java-transport\3.3.4\docker-java-transport-3.3.4.jar;C:\Users\kumar\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\kumar\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-compress\1.24.0\commons-compress-1.24.0.jar;C:\Users\kumar\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\kumar\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\kumar\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\kumar\.m2\repository\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;C:\Users\kumar\.m2\repository\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;C:\Users\kumar\.m2\repository\org\apache\logging\log4j\log4j-slf4j-impl\2.22.1\log4j-slf4j-impl-2.22.1.jar;C:\Users\kumar\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\kumar\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\kumar\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\kumar\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\kumar\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\kumar\.m2\repository\org\apache\poi\poi\5.2.3\poi-5.2.3.jar;C:\Users\kumar\.m2\repository\commons-codec\commons-codec\1.15\commons-codec-1.15.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\kumar\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\kumar\.m2\repository\com\zaxxer\SparseBitSet\1.2\SparseBitSet-1.2.jar;C:\Users\kumar\.m2\repository\org\apache\poi\poi-ooxml\5.2.3\poi-ooxml-5.2.3.jar;C:\Users\kumar\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.3\poi-ooxml-lite-5.2.3.jar;C:\Users\kumar\.m2\repository\com\github\virtuald\curvesapi\1.07\curvesapi-1.07.jar;C:\Users\kumar\.m2\repository\org\apache\xmlbeans\xmlbeans\5.1.1\xmlbeans-5.1.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\kumar"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="C:\Users\kumar\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.2.v20250131-0604\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\Projects\TestingProjects\EventManagementSystem_Selenium"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\kumar\AppData\Local\Temp\surefire4979354103151007612\surefirebooter-20250814225844697_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="23.0.2+7"/>
+    <property name="user.name" value="kumar"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-23.0.2+7"/>
+    <property name="localRepository" value="C:\Users\kumar\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\kumar\AppData\Local\Temp\"/>
+    <property name="java.version" value="23.0.2"/>
+    <property name="user.dir" value="E:\Projects\TestingProjects\EventManagementSystem_Selenium"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Users\kumar\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.2.v20250131-0604\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:/Users/kumar/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.2.v20250131-0604/jre/bin/server;C:/Users/kumar/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.2.v20250131-0604/jre/bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Program Files\PuTTY\;C:\Program Files\mvndaemon\maven-mvnd-1.0.1-windows-amd64\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.9\bin;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\OpenJDK\jdk-20.0.1\bin;C:\Users\kumar\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\kumar\AppData\Local\Programs\Python\Python310\;C:\Users\kumar\AppData\Local\Microsoft\WindowsApps;C:\Users\kumar\AppData\Roaming\npm;C:\Users\kumar\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\mingw64\mingw64\bin;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1\bin;;C:\Users\kumar\AppData\Local\Programs\mongosh\;C:\Users\kumar\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\kumar\AppData\Local\Android\Sdk;C:\Users\kumar\AppData\Local\Android\Sdk\platform-tools;C:\Users\kumar\AppData\Local\Android\Sdk\emulator;;C:\WINDOWS\System32;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="23.0.2+7"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="67.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Validate Personal Information Fields with invalid data&quot;, &quot;Hotel Booking – Input Format Validation&quot;](1)" classname="TestRunner.TestRunner" time="9.743">
+    <system-out><![CDATA[
+Scenario Outline: Validate Personal Information Fields with invalid data   # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:11
+22:58:54.263 [main] INFO  BaseClass.LibraryClass - Application launched
+22:58:54.299 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user navigates to the Hotel Booking form                     # Stepdefinitions.HotelBookingInputFormatSteps.user_navigates_to_booking_form()
+22:58:54.558 [main] INFO  Utilities.ReusableFunctions - enterText(): 'John' entered in: First Name
+22:58:54.755 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Doe' entered in: Last Name
+22:58:54.755 [main] INFO  BaseClass.LibraryClass - entered first name and last name executed
+  ✔ When the user enters first name "John" and last name "Doe" are "valid" # Stepdefinitions.HotelBookingInputFormatSteps.user_enters_first_name_and_last_name(java.lang.String,java.lang.String,java.lang.String)
+22:58:54.847 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+22:58:54.848 [main] INFO  BaseClass.LibraryClass - submits the form executed
+  ✔ And submits the form                                                   # Stepdefinitions.HotelBookingInputFormatSteps.submits_the_form()
+22:58:54.907 [main] INFO  BaseClass.LibraryClass - verify invalid name error executed
+  ✔ Then an error message should be displayed for an invalid name          # Stepdefinitions.HotelBookingInputFormatSteps.verify_invalid_name_error()
+22:58:55.872 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+SLF4J(W): Class path contains SLF4J bindings targeting slf4j-api versions 1.7.x or earlier.
+SLF4J(W): Ignoring binding found at [jar:file:/C:/Users/kumar/.m2/repository/org/apache/logging/log4j/log4j-slf4j-impl/2.22.1/log4j-slf4j-impl-2.22.1.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J(W): See https://www.slf4j.org/codes.html#ignoredBindings for an explanation.
+Aug 14, 2025 10:58:47 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate Personal Information Fields with invalid data&quot;, &quot;Hotel Booking – Input Format Validation&quot;](2)" classname="TestRunner.TestRunner" time="10.162">
+    <failure message="no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#name\-error&quot;}&#10;  (Session info: chrome=139.0.7258.127)&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception&#10;Build info: version: &apos;4.34.0&apos;, revision: &apos;707dcb4246*&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;23.0.2&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Command: [f319e55e740465aca32c3532f113d4bd, findElement {using=id, value=name-error}]&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.127, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\kumar\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50340}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50340/devtoo..., se:cdpVersion: 139.0.7258.127, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: f319e55e740465aca32c3532f113d4bd" type="org.openqa.selenium.NoSuchElementException"><![CDATA[org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"css selector","selector":"#name\-error"}
+  (Session info: chrome=139.0.7258.127)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f319e55e740465aca32c3532f113d4bd, findElement {using=id, value=name-error}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.127, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\kumar\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50340}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50340/devtoo..., se:cdpVersion: 139.0.7258.127, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f319e55e740465aca32c3532f113d4bd
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.isDisplayed(Unknown Source)
+	at Stepdefinitions.HotelBookingInputFormatSteps.user_enters_first_name_and_last_name(HotelBookingInputFormatSteps.java:53)
+	at ✽.the user enters first name "123" and last name "456" are "invalid"(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:5)
+]]></failure>
+    <system-out><![CDATA[
+Scenario Outline: Validate Personal Information Fields with invalid data    # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:12
+22:59:02.803 [main] INFO  BaseClass.LibraryClass - Application launched
+22:59:02.836 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user navigates to the Hotel Booking form                      # Stepdefinitions.HotelBookingInputFormatSteps.user_navigates_to_booking_form()
+22:59:04.012 [main] INFO  Utilities.ReusableFunctions - enterText(): '123' entered in: First Name
+22:59:04.596 [main] INFO  Utilities.ReusableFunctions - enterText(): '456' entered in: Last Name
+22:59:04.597 [main] ERROR BaseClass.LibraryClass - BUG: Invalid name accepted
+  ✘ When the user enters first name "123" and last name "456" are "invalid" # Stepdefinitions.HotelBookingInputFormatSteps.user_enters_first_name_and_last_name(java.lang.String,java.lang.String,java.lang.String)
+        org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#name\-error"}
+          (Session info: chrome=139.0.7258.127)
+        For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+        Build info: version: '4.34.0', revision: '707dcb4246*'
+        System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+        Driver info: org.openqa.selenium.chrome.ChromeDriver
+        Command: [f319e55e740465aca32c3532f113d4bd, findElement {using=id, value=name-error}]
+        Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.127, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\kumar\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50340}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50340/devtoo..., se:cdpVersion: 139.0.7258.127, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+        Session ID: f319e55e740465aca32c3532f113d4bd
+        	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+        	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+        	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+        	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+        	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+        	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+        	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+        	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+        	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+        	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+        	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+        	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+        	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+        	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+        	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+        	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+        	at jdk.proxy2/jdk.proxy2.$Proxy36.isDisplayed(Unknown Source)
+        	at Stepdefinitions.HotelBookingInputFormatSteps.user_enters_first_name_and_last_name(HotelBookingInputFormatSteps.java:53)
+        	at ✽.the user enters first name "123" and last name "456" are "invalid"(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:5)
+  ↷ And submits the form                                                    # Stepdefinitions.HotelBookingInputFormatSteps.submits_the_form()
+  ↷ Then an error message should be displayed for an invalid name           # Stepdefinitions.HotelBookingInputFormatSteps.verify_invalid_name_error()
+22:59:05.689 [main] INFO  BaseClass.LibraryClass - Screenshot saved: E:\Projects\TestingProjects\EventManagementSystem_Selenium/target/screenshots/Validate Personal Information Fields with invalid data_20250814_225905.png
+22:59:06.058 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 10:58:57 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check for valid and invalid phone number format&quot;, &quot;Hotel Booking – Input Format Validation&quot;](3)" classname="TestRunner.TestRunner" time="7.577">
+    <system-out><![CDATA[
+Scenario Outline: Check for valid and invalid phone number format # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:22
+22:59:12.836 [main] INFO  BaseClass.LibraryClass - Application launched
+22:59:12.861 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user navigates to the Hotel Booking form            # Stepdefinitions.HotelBookingInputFormatSteps.user_navigates_to_booking_form()
+22:59:13.095 [main] INFO  Utilities.ReusableFunctions - enterText(): '9876543210' entered in: Phone Number
+22:59:13.095 [main] INFO  BaseClass.LibraryClass - phone number entered method executed
+  ✔ When the user enters "9876543210" in the Phone Number field   # Stepdefinitions.HotelBookingInputFormatSteps.user_enters_phone(java.lang.String)
+22:59:13.278 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+22:59:13.279 [main] INFO  BaseClass.LibraryClass - submits the form executed
+  ✔ And submits the form                                          # Stepdefinitions.HotelBookingInputFormatSteps.submits_the_form()
+22:59:13.310 [main] INFO  BaseClass.LibraryClass - The error is not present
+22:59:13.310 [main] ERROR BaseClass.LibraryClass - BUG: An error message was displayed for a VALID phone number.
+  ✔ Then the phone number validation should be "valid"            # Stepdefinitions.HotelBookingInputFormatSteps.the_phone_number_validation_should_be(java.lang.String)
+22:59:13.651 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 10:59:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check for valid and invalid phone number format&quot;, &quot;Hotel Booking – Input Format Validation&quot;](4)" classname="TestRunner.TestRunner" time="45.588">
+    <failure message="BUG FOUND: The phone number error message element could not be found. The form likely submitted incorrectly." type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: BUG FOUND: The phone number error message element could not be found. The form likely submitted incorrectly.
+	at org.testng.Assert.fail(Assert.java:111)
+	at Stepdefinitions.HotelBookingInputFormatSteps.the_phone_number_validation_should_be(HotelBookingInputFormatSteps.java:102)
+	at ✽.the phone number validation should be "invalid"(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:18)
+]]></failure>
+    <system-out><![CDATA[
+Scenario Outline: Check for valid and invalid phone number format # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:23
+22:59:56.189 [main] INFO  BaseClass.LibraryClass - Application launched
+22:59:56.221 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user navigates to the Hotel Booking form            # Stepdefinitions.HotelBookingInputFormatSteps.user_navigates_to_booking_form()
+22:59:56.655 [main] INFO  Utilities.ReusableFunctions - enterText(): 'abce123' entered in: Phone Number
+22:59:56.655 [main] INFO  BaseClass.LibraryClass - phone number entered method executed
+  ✔ When the user enters "abce123" in the Phone Number field      # Stepdefinitions.HotelBookingInputFormatSteps.user_enters_phone(java.lang.String)
+22:59:56.991 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+22:59:56.992 [main] INFO  BaseClass.LibraryClass - submits the form executed
+  ✔ And submits the form                                          # Stepdefinitions.HotelBookingInputFormatSteps.submits_the_form()
+22:59:57.508 [main] ERROR BaseClass.LibraryClass - BUG FOUND: No validation message appeared for an invalid phone number.
+  ✘ Then the phone number validation should be "invalid"          # Stepdefinitions.HotelBookingInputFormatSteps.the_phone_number_validation_should_be(java.lang.String)
+        java.lang.AssertionError: BUG FOUND: The phone number error message element could not be found. The form likely submitted incorrectly.
+        	at org.testng.Assert.fail(Assert.java:111)
+        	at Stepdefinitions.HotelBookingInputFormatSteps.the_phone_number_validation_should_be(HotelBookingInputFormatSteps.java:102)
+        	at ✽.the phone number validation should be "invalid"(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:18)
+22:59:58.569 [main] INFO  BaseClass.LibraryClass - Screenshot saved: E:\Projects\TestingProjects\EventManagementSystem_Selenium/target/screenshots/Check for valid and invalid phone number format_20250814_225958.png
+22:59:59.237 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 10:59:14 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Validation&quot;](5)" classname="TestRunner.TestRunner" time="7.413">
+    <system-out><![CDATA[
+Scenario Outline: Validate visibility of required fields on Hotel Booking page  # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingMandatoryField.feature:9
+23:00:05.961 [main] INFO  BaseClass.LibraryClass - Application launched
+23:00:05.972 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user is on the Hotel Booking page                                 # Stepdefinitions.HotelBookingMandatoryFieldSteps.user_is_on_hotel_booking_page()
+23:00:06.045 [main] INFO  Utilities.ReusableFunctions -  Element visible: First Name
+  ✔ Then the "First Name" field of type "input" on hotel form should be visible # Stepdefinitions.HotelBookingMandatoryFieldSteps.field_should_be_visible_on_hotel_form(java.lang.String,java.lang.String)
+23:00:06.652 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:00:00 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Validation&quot;](6)" classname="TestRunner.TestRunner" time="42.27">
+    <system-out><![CDATA[
+Scenario Outline: Validate visibility of required fields on Hotel Booking page # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingMandatoryField.feature:10
+23:00:48.624 [main] INFO  BaseClass.LibraryClass - Application launched
+23:00:48.634 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user is on the Hotel Booking page                                # Stepdefinitions.HotelBookingMandatoryFieldSteps.user_is_on_hotel_booking_page()
+23:00:48.661 [main] INFO  Utilities.ReusableFunctions -  Element visible: Last Name
+  ✔ Then the "Last Name" field of type "input" on hotel form should be visible # Stepdefinitions.HotelBookingMandatoryFieldSteps.field_should_be_visible_on_hotel_form(java.lang.String,java.lang.String)
+23:00:48.902 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:00:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Validation&quot;](7)" classname="TestRunner.TestRunner" time="6.757">
+    <system-out><![CDATA[
+Scenario Outline: Validate visibility of required fields on Hotel Booking page # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingMandatoryField.feature:11
+23:00:55.434 [main] INFO  BaseClass.LibraryClass - Application launched
+23:00:55.446 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user is on the Hotel Booking page                                # Stepdefinitions.HotelBookingMandatoryFieldSteps.user_is_on_hotel_booking_page()
+23:00:55.482 [main] INFO  Utilities.ReusableFunctions -  Element visible: Email
+  ✔ Then the "Email" field of type "input" on hotel form should be visible     # Stepdefinitions.HotelBookingMandatoryFieldSteps.field_should_be_visible_on_hotel_form(java.lang.String,java.lang.String)
+23:00:55.680 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:00:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Validation&quot;](8)" classname="TestRunner.TestRunner" time="42.166">
+    <system-out><![CDATA[
+Scenario Outline: Validate visibility of required fields on Hotel Booking page # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingMandatoryField.feature:12
+23:01:37.602 [main] INFO  BaseClass.LibraryClass - Application launched
+23:01:37.613 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user is on the Hotel Booking page                                # Stepdefinitions.HotelBookingMandatoryFieldSteps.user_is_on_hotel_booking_page()
+23:01:37.644 [main] INFO  Utilities.ReusableFunctions -  Element visible: Phone
+  ✔ Then the "Phone" field of type "input" on hotel form should be visible     # Stepdefinitions.HotelBookingMandatoryFieldSteps.field_should_be_visible_on_hotel_form(java.lang.String,java.lang.String)
+23:01:37.852 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:00:56 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Validation&quot;](9)" classname="TestRunner.TestRunner" time="42.196">
+    <system-out><![CDATA[
+Scenario Outline: Validate visibility of required fields on Hotel Booking page    # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingMandatoryField.feature:13
+23:02:19.786 [main] INFO  BaseClass.LibraryClass - Application launched
+23:02:19.795 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user is on the Hotel Booking page                                   # Stepdefinitions.HotelBookingMandatoryFieldSteps.user_is_on_hotel_booking_page()
+23:02:19.830 [main] INFO  Utilities.ReusableFunctions -  Element visible: Room Type
+  ✔ Then the "Room Type" field of type "dropdown" on hotel form should be visible # Stepdefinitions.HotelBookingMandatoryFieldSteps.field_should_be_visible_on_hotel_form(java.lang.String,java.lang.String)
+23:02:20.049 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:01:38 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Validation&quot;](10)" classname="TestRunner.TestRunner" time="6.713">
+    <system-out><![CDATA[
+Scenario Outline: Validate visibility of required fields on Hotel Booking page        # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingMandatoryField.feature:14
+23:02:26.484 [main] INFO  BaseClass.LibraryClass - Application launched
+23:02:26.497 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user is on the Hotel Booking page                                       # Stepdefinitions.HotelBookingMandatoryFieldSteps.user_is_on_hotel_booking_page()
+23:02:26.531 [main] INFO  Utilities.ReusableFunctions -  Element visible: Number of Guests
+  ✔ Then the "Number of Guests" field of type "input" on hotel form should be visible # Stepdefinitions.HotelBookingMandatoryFieldSteps.field_should_be_visible_on_hotel_form(java.lang.String,java.lang.String)
+23:02:26.762 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:02:21 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Validation&quot;](11)" classname="TestRunner.TestRunner" time="6.51">
+    <system-out><![CDATA[
+Scenario Outline: Validate visibility of required fields on Hotel Booking page     # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingMandatoryField.feature:15
+23:02:33.014 [main] INFO  BaseClass.LibraryClass - Application launched
+23:02:33.024 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user is on the Hotel Booking page                                    # Stepdefinitions.HotelBookingMandatoryFieldSteps.user_is_on_hotel_booking_page()
+23:02:33.056 [main] INFO  Utilities.ReusableFunctions -  Element visible: Check-in Date
+  ✔ Then the "Check-in Date" field of type "input" on hotel form should be visible # Stepdefinitions.HotelBookingMandatoryFieldSteps.field_should_be_visible_on_hotel_form(java.lang.String,java.lang.String)
+23:02:33.275 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:02:27 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Validation&quot;](12)" classname="TestRunner.TestRunner" time="6.466">
+    <system-out><![CDATA[
+Scenario Outline: Validate visibility of required fields on Hotel Booking page      # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingMandatoryField.feature:16
+23:02:39.485 [main] INFO  BaseClass.LibraryClass - Application launched
+23:02:39.495 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user is on the Hotel Booking page                                     # Stepdefinitions.HotelBookingMandatoryFieldSteps.user_is_on_hotel_booking_page()
+23:02:39.523 [main] INFO  Utilities.ReusableFunctions -  Element visible: Check-out Date
+  ✔ Then the "Check-out Date" field of type "input" on hotel form should be visible # Stepdefinitions.HotelBookingMandatoryFieldSteps.field_should_be_visible_on_hotel_form(java.lang.String,java.lang.String)
+23:02:39.743 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:02:34 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Validation&quot;](13)" classname="TestRunner.TestRunner" time="6.675">
+    <system-out><![CDATA[
+Scenario Outline: Validate visibility of required fields on Hotel Booking page    # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingMandatoryField.feature:17
+23:02:46.072 [main] INFO  BaseClass.LibraryClass - Application launched
+23:02:46.083 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user is on the Hotel Booking page                                   # Stepdefinitions.HotelBookingMandatoryFieldSteps.user_is_on_hotel_booking_page()
+23:02:46.116 [main] INFO  Utilities.ReusableFunctions -  Element visible: Price/Night
+  ✔ Then the "Price/Night" field of type "slider" on hotel form should be visible # Stepdefinitions.HotelBookingMandatoryFieldSteps.field_should_be_visible_on_hotel_form(java.lang.String,java.lang.String)
+23:02:46.409 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:02:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate visibility of required fields on Hotel Booking page&quot;, &quot;Hotel Booking – Mandatory Field Validation&quot;](14)" classname="TestRunner.TestRunner" time="7.534">
+    <system-out><![CDATA[
+Scenario Outline: Validate visibility of required fields on Hotel Booking page   # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingMandatoryField.feature:18
+23:02:53.178 [main] INFO  BaseClass.LibraryClass - Application launched
+23:02:53.190 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given the user is on the Hotel Booking page                                  # Stepdefinitions.HotelBookingMandatoryFieldSteps.user_is_on_hotel_booking_page()
+23:02:53.226 [main] INFO  Utilities.ReusableFunctions -  Element visible: Free Pickup
+  ✔ Then the "Free Pickup" field of type "radio" on hotel form should be visible # Stepdefinitions.HotelBookingMandatoryFieldSteps.field_should_be_visible_on_hotel_form(java.lang.String,java.lang.String)
+23:02:53.953 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:02:47 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](15)" classname="TestRunner.TestRunner" time="6.646">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:10
+23:02:55.055 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:03:00.327 [main] INFO  BaseClass.LibraryClass - Application launched
+23:03:00.336 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:03:00.366 [main] INFO  Utilities.ReusableFunctions -  Element visible: From
+  ✔ Then the "From" of type "input" should be visible                        # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:03:00.599 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:02:54 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](16)" classname="TestRunner.TestRunner" time="6.61">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:11
+23:03:01.675 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:03:06.951 [main] INFO  BaseClass.LibraryClass - Application launched
+23:03:06.959 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:03:06.995 [main] INFO  Utilities.ReusableFunctions -  Element visible: To
+  ✔ Then the "To" of type "input" should be visible                          # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:03:07.212 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:03:01 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](17)" classname="TestRunner.TestRunner" time="42.454">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:12
+23:03:08.280 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:03:49.391 [main] INFO  BaseClass.LibraryClass - Application launched
+23:03:49.402 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:03:49.432 [main] INFO  Utilities.ReusableFunctions -  Element visible: Boarding Point
+  ✔ Then the "Boarding Point" of type "input" should be visible              # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:03:49.672 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:03:08 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](18)" classname="TestRunner.TestRunner" time="6.535">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:13
+23:03:50.706 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:03:55.935 [main] INFO  BaseClass.LibraryClass - Application launched
+23:03:55.945 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:03:55.972 [main] INFO  Utilities.ReusableFunctions -  Element visible: Dropping Point
+  ✔ Then the "Dropping Point" of type "input" should be visible              # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:03:56.209 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:03:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](19)" classname="TestRunner.TestRunner" time="53.779">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:14
+23:03:57.282 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:04:49.646 [main] INFO  BaseClass.LibraryClass - Application launched
+23:04:49.662 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:04:49.705 [main] INFO  Utilities.ReusableFunctions -  Element visible: Date
+  ✔ Then the "Date" of type "input" should be visible                        # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:04:49.989 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:03:57 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](20)" classname="TestRunner.TestRunner" time="44.99">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:15
+23:04:51.359 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:05:34.733 [main] INFO  BaseClass.LibraryClass - Application launched
+23:05:34.744 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:05:34.771 [main] INFO  Utilities.ReusableFunctions -  Element visible: Time
+  ✔ Then the "Time" of type "dropdown" should be visible                     # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:05:35.008 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:04:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](21)" classname="TestRunner.TestRunner" time="42.611">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:16
+23:05:36.126 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:06:17.388 [main] INFO  BaseClass.LibraryClass - Application launched
+23:06:17.397 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:06:17.423 [main] INFO  Utilities.ReusableFunctions -  Element visible: Bus Type
+  ✔ Then the "Bus Type" of type "dropdown" should be visible                 # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:06:17.620 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:05:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](22)" classname="TestRunner.TestRunner" time="6.482">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:17
+23:06:18.691 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:06:23.887 [main] INFO  BaseClass.LibraryClass - Application launched
+23:06:23.897 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:06:23.924 [main] INFO  Utilities.ReusableFunctions -  Element visible: Name
+  ✔ Then the "Name" of type "input" should be visible                        # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:06:24.102 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:06:18 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](23)" classname="TestRunner.TestRunner" time="6.484">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:18
+23:06:25.159 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:06:30.354 [main] INFO  BaseClass.LibraryClass - Application launched
+23:06:30.366 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:06:30.394 [main] INFO  Utilities.ReusableFunctions -  Element visible: Phone
+  ✔ Then the "Phone" of type "input" should be visible                       # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:06:30.590 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:06:25 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](24)" classname="TestRunner.TestRunner" time="6.561">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:19
+23:06:31.602 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:06:36.782 [main] INFO  BaseClass.LibraryClass - Application launched
+23:06:36.790 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:06:36.842 [main] INFO  Utilities.ReusableFunctions -  Element visible: Gender - Male
+23:06:36.863 [main] INFO  Utilities.ReusableFunctions -  Element visible: Gender - Female
+23:06:36.894 [main] INFO  Utilities.ReusableFunctions -  Element visible: Gender - Other
+  ✔ Then the "Gender" of type "radio" should be visible                      # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:06:37.149 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:06:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](25)" classname="TestRunner.TestRunner" time="42.132">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:20
+23:06:38.227 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:07:19.082 [main] INFO  BaseClass.LibraryClass - Application launched
+23:07:19.091 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:07:19.122 [main] INFO  Utilities.ReusableFunctions -  Element visible: Country
+  ✔ Then the "Country" of type "dropdown" should be visible                  # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:07:19.287 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:06:38 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](26)" classname="TestRunner.TestRunner" time="6.559">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:21
+23:07:20.287 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:07:25.617 [main] INFO  BaseClass.LibraryClass - Application launched
+23:07:25.626 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:07:25.660 [main] INFO  Utilities.ReusableFunctions -  Element visible: Address
+  ✔ Then the "Address" of type "textarea" should be visible                  # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:07:25.848 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:07:20 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Check if all fields are present on the Ticket Booking form&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](27)" classname="TestRunner.TestRunner" time="6.622">
+    <system-out><![CDATA[
+Scenario Outline: Check if all fields are present on the Ticket Booking form # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:22
+23:07:26.976 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:07:32.186 [main] INFO  BaseClass.LibraryClass - Application launched
+23:07:32.197 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                             # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:07:32.227 [main] INFO  Utilities.ReusableFunctions -  Element visible: Submit
+  ✔ Then the "Submit" of type "button" should be visible                     # Stepdefinitions.TicketBookingSteps.field_should_be_visible(java.lang.String,java.lang.String)
+23:07:32.472 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:07:26 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](28)" classname="TestRunner.TestRunner" time="7.396">
+    <system-out><![CDATA[
+Scenario Outline: Validate required Booking Fields with invalid or blank data                 # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:32
+23:07:33.389 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:07:38.632 [main] INFO  BaseClass.LibraryClass - Application launched
+23:07:38.643 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                                              # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:07:38.766 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '' in field.
+23:07:38.901 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Bhopal' in field.
+23:07:39.009 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'BusStop1' in field.
+23:07:39.101 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Stop2' in field.
+23:07:39.204 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '2024-01-01' in field.
+23:07:39.204 [main] INFO  BaseClass.LibraryClass - invalid data aand blank data method executed
+  ✔ When the user enters "", "Bhopal", "BusStop1", "Stop2", "2024-01-01" in respective fields # Stepdefinitions.TicketBookingSteps.user_enters_invalid_or_blank_data(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+23:07:39.285 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+23:07:39.286 [main] INFO  BaseClass.LibraryClass - submit ticket booking form executed
+  ✔ And submits the ticket booking form                                                       # Stepdefinitions.TicketBookingSteps.submit_ticket_booking_form()
+23:07:39.287 [main] INFO  BaseClass.LibraryClass - validation error should method executed from ticketbookingsteps
+  ✔ Then validation error should appear for required fields                                   # Stepdefinitions.TicketBookingSteps.validation_error_should_appear()
+23:07:39.870 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:07:33 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](29)" classname="TestRunner.TestRunner" time="7.241">
+    <system-out><![CDATA[
+Scenario Outline: Validate required Booking Fields with invalid or blank data                 # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:33
+23:07:40.826 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:07:46.387 [main] INFO  BaseClass.LibraryClass - Application launched
+23:07:46.394 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                                              # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:07:46.496 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Indore' in field.
+23:07:46.622 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '' in field.
+23:07:46.708 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'BusStop1' in field.
+23:07:46.768 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Stop2' in field.
+23:07:46.839 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '2024-01-01' in field.
+23:07:46.839 [main] INFO  BaseClass.LibraryClass - invalid data aand blank data method executed
+  ✔ When the user enters "Indore", "", "BusStop1", "Stop2", "2024-01-01" in respective fields # Stepdefinitions.TicketBookingSteps.user_enters_invalid_or_blank_data(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+23:07:46.917 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+23:07:46.917 [main] INFO  BaseClass.LibraryClass - submit ticket booking form executed
+  ✔ And submits the ticket booking form                                                       # Stepdefinitions.TicketBookingSteps.submit_ticket_booking_form()
+23:07:46.918 [main] INFO  BaseClass.LibraryClass - validation error should method executed from ticketbookingsteps
+  ✔ Then validation error should appear for required fields                                   # Stepdefinitions.TicketBookingSteps.validation_error_should_appear()
+23:07:47.113 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:07:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](30)" classname="TestRunner.TestRunner" time="7.022">
+    <system-out><![CDATA[
+Scenario Outline: Validate required Booking Fields with invalid or blank data              # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:34
+23:07:48.044 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:07:53.376 [main] INFO  BaseClass.LibraryClass - Application launched
+23:07:53.385 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                                           # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:07:53.475 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Ujjain' in field.
+23:07:53.580 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Dewas' in field.
+23:07:53.673 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '' in field.
+23:07:53.741 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Stop2' in field.
+23:07:53.867 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '2024-01-01' in field.
+23:07:53.867 [main] INFO  BaseClass.LibraryClass - invalid data aand blank data method executed
+  ✔ When the user enters "Ujjain", "Dewas", "", "Stop2", "2024-01-01" in respective fields # Stepdefinitions.TicketBookingSteps.user_enters_invalid_or_blank_data(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+23:07:53.924 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+23:07:53.924 [main] INFO  BaseClass.LibraryClass - submit ticket booking form executed
+  ✔ And submits the ticket booking form                                                    # Stepdefinitions.TicketBookingSteps.submit_ticket_booking_form()
+23:07:53.925 [main] INFO  BaseClass.LibraryClass - validation error should method executed from ticketbookingsteps
+  ✔ Then validation error should appear for required fields                                # Stepdefinitions.TicketBookingSteps.validation_error_should_appear()
+23:07:54.134 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:07:47 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](31)" classname="TestRunner.TestRunner" time="44.152">
+    <system-out><![CDATA[
+Scenario Outline: Validate required Booking Fields with invalid or blank data                 # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:35
+23:07:55.157 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:08:36.103 [main] INFO  BaseClass.LibraryClass - Application launched
+23:08:36.164 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                                              # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:08:36.583 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Ujjain' in field.
+23:08:36.916 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Dewas' in field.
+23:08:37.286 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'BusStop1' in field.
+23:08:37.572 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '' in field.
+23:08:37.791 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '2024-01-01' in field.
+23:08:37.791 [main] INFO  BaseClass.LibraryClass - invalid data aand blank data method executed
+  ✔ When the user enters "Ujjain", "Dewas", "BusStop1", "", "2024-01-01" in respective fields # Stepdefinitions.TicketBookingSteps.user_enters_invalid_or_blank_data(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+23:08:37.949 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+23:08:37.949 [main] INFO  BaseClass.LibraryClass - submit ticket booking form executed
+  ✔ And submits the ticket booking form                                                       # Stepdefinitions.TicketBookingSteps.submit_ticket_booking_form()
+23:08:37.953 [main] INFO  BaseClass.LibraryClass - validation error should method executed from ticketbookingsteps
+  ✔ Then validation error should appear for required fields                                   # Stepdefinitions.TicketBookingSteps.validation_error_should_appear()
+23:08:38.284 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:07:55 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate required Booking Fields with invalid or blank data&quot;, &quot;Ticket Booking – Field Validation and Data Format&quot;](32)" classname="TestRunner.TestRunner" time="8.043">
+    <system-out><![CDATA[
+Scenario Outline: Validate required Booking Fields with invalid or blank data            # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/TicketBookingValidation.feature:36
+23:08:40.179 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:08:45.467 [main] INFO  BaseClass.LibraryClass - Application launched
+23:08:45.475 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given the user is on the Ticket Booking page                                         # Stepdefinitions.TicketBookingSteps.user_on_ticket_booking_page()
+23:08:45.608 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Ujjain' in field.
+23:08:45.720 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Dewas' in field.
+23:08:45.812 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'BusStop1' in field.
+23:08:45.889 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered 'Stop2' in field.
+23:08:45.967 [main] INFO  Utilities.ReusableFunctions -  sendText(): Entered '' in field.
+23:08:45.968 [main] INFO  BaseClass.LibraryClass - invalid data aand blank data method executed
+  ✔ When the user enters "Ujjain", "Dewas", "BusStop1", "Stop2", "" in respective fields # Stepdefinitions.TicketBookingSteps.user_enters_invalid_or_blank_data(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+23:08:46.033 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+23:08:46.033 [main] INFO  BaseClass.LibraryClass - submit ticket booking form executed
+  ✔ And submits the ticket booking form                                                  # Stepdefinitions.TicketBookingSteps.submit_ticket_booking_form()
+23:08:46.034 [main] INFO  BaseClass.LibraryClass - validation error should method executed from ticketbookingsteps
+  ✔ Then validation error should appear for required fields                              # Stepdefinitions.TicketBookingSteps.validation_error_should_appear()
+23:08:46.337 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:08:39 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Testing Hotel Booking Form for Valid Data&quot;, &quot;Data Driven Testing for Hotel Booking Form&quot;](1)" classname="TestRunner.DataDriven_TestRunner" time="10.409">
+    <system-out><![CDATA[
+Scenario: Testing Hotel Booking Form for Valid Data # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/DataDriven_Features/HotelBooking.feature:3
+23:08:52.917 [main] INFO  BaseClass.LibraryClass - Application launched
+23:08:52.925 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given Navigate to the Hotel Booking Page        # Stepdefinitions.DataDriven_HotelBookingSteps.navigate_to_the_hotel_booking_page()
+23:08:53.059 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:08:53.064 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:08:53.066 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+23:08:53.096 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:08:53.953 [main] INFO  BaseClass.LibraryClass - Filling form for: {FirstName=Jhon, LastName=Doe, Email=john@sample.com, PhoneNumber=9876543210, Room Type=Deluxe Double Room, Number of Guests=2, Check in Date=8/1/25, Check Out Date=8/5/25, Price/night=2000, Free Pickup=YES, Guest Rating=Excellent, Location=City Center, Your Message=Oahra is a good place, Validation=Valid}
+23:08:54.070 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Jhon' entered in: First Name
+23:08:54.163 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Doe' entered in: Last Name
+23:08:54.242 [main] INFO  Utilities.ReusableFunctions - enterText(): 'john@sample.com' entered in: Email
+23:08:54.315 [main] INFO  Utilities.ReusableFunctions - enterText(): '9876543210' entered in: Phone
+23:08:54.409 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Deluxe Double Room' in field.
+23:08:54.516 [main] INFO  Utilities.ReusableFunctions - enterText(): '2' entered in: Number of Guests
+23:08:54.621 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/1/25' entered in: Check-In Date
+23:08:54.698 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/5/25' entered in: Check-Out Date
+23:08:54.721 [main] INFO  Utilities.ReusableFunctions - chooseFromSlider(): '2000' set in: Price
+23:08:54.802 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Pickup Yes
+23:08:54.910 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Excellent' in field.
+23:08:55.007 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'City Center' in field.
+23:08:55.101 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Oahra is a good place' entered in: Message
+23:08:55.175 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+23:08:55.204 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result First Name: Jhon
+23:08:55.226 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Last Name: Doe
+23:08:55.250 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Email: john@sample.com
+23:08:55.275 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 9876543210
+23:08:55.299 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Guest Count: 2
+23:08:55.324 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-In: 8/1/25
+23:08:55.352 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-Out: 8/5/25
+23:08:55.383 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Price: 2000
+23:08:55.412 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Rating: Excellent
+23:08:55.440 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Location: City Center
+23:08:55.465 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Message: Oahra is a good place
+23:08:55.465 [main] INFO  BaseClass.LibraryClass - Filling form for: {FirstName=Sam, LastName=Avan, Email=sam@email.com, PhoneNumber=7894561230, Room Type=Single Room, Number of Guests=1, Check in Date=8/10/25, Check Out Date=8/15/25, Price/night=1000, Free Pickup=YES, Guest Rating=Very Good, Location=City Center, Your Message=Enies lobby is a great arc, Validation=Valid}
+23:08:55.551 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Sam' entered in: First Name
+23:08:55.632 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Avan' entered in: Last Name
+23:08:55.717 [main] INFO  Utilities.ReusableFunctions - enterText(): 'sam@email.com' entered in: Email
+23:08:55.819 [main] INFO  Utilities.ReusableFunctions - enterText(): '7894561230' entered in: Phone
+23:08:55.909 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Single Room' in field.
+23:08:55.973 [main] INFO  Utilities.ReusableFunctions - enterText(): '1' entered in: Number of Guests
+23:08:56.047 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/10/25' entered in: Check-In Date
+23:08:56.119 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/15/25' entered in: Check-Out Date
+23:08:56.137 [main] INFO  Utilities.ReusableFunctions - chooseFromSlider(): '1000' set in: Price
+23:08:56.181 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Pickup Yes
+23:08:56.251 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Very Good' in field.
+23:08:56.331 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'City Center' in field.
+23:08:56.431 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Enies lobby is a great arc' entered in: Message
+23:08:56.482 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+23:08:56.495 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result First Name: Sam
+23:08:56.510 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Last Name: Avan
+23:08:56.528 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Email: sam@email.com
+23:08:56.555 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 7894561230
+23:08:56.577 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Guest Count: 1
+23:08:56.601 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-In: 8/10/25
+23:08:56.616 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-Out: 8/15/25
+23:08:56.638 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Price: 1000
+23:08:56.654 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Rating: Very Good
+23:08:56.670 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Location: City Center
+23:08:56.684 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Message: Enies lobby is a great arc
+  ✔ When Fill the data to Hotel Booking Form        # Stepdefinitions.DataDriven_HotelBookingSteps.fill_the_data_to_hotel_booking_form()
+23:08:56.685 [main] INFO  BaseClass.LibraryClass - Validating result table for: {FirstName=Sam, LastName=Avan, Email=sam@email.com, PhoneNumber=7894561230, Room Type=Single Room, Number of Guests=1, Check in Date=8/10/25, Check Out Date=8/15/25, Price/night=1000, Free Pickup=YES, Guest Rating=Very Good, Location=City Center, Your Message=Enies lobby is a great arc, Validation=Valid}
+  ✔ Then Validate the Hotel result table            # Stepdefinitions.DataDriven_HotelBookingSteps.validate_the_hotel_result_table()
+23:08:56.928 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:08:47 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Testing Hotel Booking Form for Invalid Data&quot;, &quot;Data Driven Testing for Hotel Booking Form&quot;](2)" classname="TestRunner.DataDriven_TestRunner" time="10.947">
+    <failure message="The following asserts failed:&#10;	BUG: Invalid email accepted expected [false] but found [true],&#10;	BUG: Invalid email accepted expected [false] but found [true]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+The following asserts failed:
+	BUG: Invalid email accepted expected [false] but found [true],
+	BUG: Invalid email accepted expected [false] but found [true]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at Stepdefinitions.DataDriven_HotelBookingSteps.validate_the_hotel_result_table(DataDriven_HotelBookingSteps.java:159)
+	at ✽.Validate the Hotel result table(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/DataDriven_Features/HotelBooking.feature:11)
+]]></failure>
+    <system-out><![CDATA[
+Scenario: Testing Hotel Booking Form for Invalid Data # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/DataDriven_Features/HotelBooking.feature:8
+23:09:03.302 [main] INFO  BaseClass.LibraryClass - Application launched
+23:09:03.311 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+  ✔ Given Navigate to the Hotel Booking Page          # Stepdefinitions.DataDriven_HotelBookingSteps.navigate_to_the_hotel_booking_page()
+23:09:03.323 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:09:03.325 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:09:03.326 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+23:09:03.327 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:09:03.389 [main] INFO  BaseClass.LibraryClass - Filling form for: {FirstName=123, LastName=456, Email=asdfasdfasd, PhoneNumber=abcae, Room Type=Deluxe Double Room, Number of Guests=2, Check in Date=8/1/25, Check Out Date=8/5/25, Price/night=2000, Free Pickup=YES, Guest Rating=Excellent, Location=City Center, Your Message=Oahra is a good place, Validation=Invalid}
+23:09:03.523 [main] INFO  Utilities.ReusableFunctions - enterText(): '123' entered in: First Name
+23:09:03.634 [main] INFO  Utilities.ReusableFunctions - enterText(): '456' entered in: Last Name
+23:09:03.723 [main] INFO  Utilities.ReusableFunctions - enterText(): 'asdfasdfasd' entered in: Email
+23:09:03.804 [main] INFO  Utilities.ReusableFunctions - enterText(): 'abcae' entered in: Phone
+23:09:03.918 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Deluxe Double Room' in field.
+23:09:04.041 [main] INFO  Utilities.ReusableFunctions - enterText(): '2' entered in: Number of Guests
+23:09:04.171 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/1/25' entered in: Check-In Date
+23:09:04.295 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/5/25' entered in: Check-Out Date
+23:09:04.312 [main] INFO  Utilities.ReusableFunctions - chooseFromSlider(): '2000' set in: Price
+23:09:04.388 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Pickup Yes
+23:09:04.478 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Excellent' in field.
+23:09:04.560 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'City Center' in field.
+23:09:04.672 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Oahra is a good place' entered in: Message
+23:09:04.829 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+23:09:04.879 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result First Name: 123
+23:09:04.907 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Last Name: 456
+23:09:04.939 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Email: asdfasdfasd
+23:09:04.993 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: abcae
+23:09:05.009 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Guest Count: 2
+23:09:05.025 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-In: 8/1/25
+23:09:05.045 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-Out: 8/5/25
+23:09:05.062 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Price: 2000
+23:09:05.078 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Rating: Excellent
+23:09:05.098 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Location: City Center
+23:09:05.118 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Message: Oahra is a good place
+23:09:05.118 [main] INFO  BaseClass.LibraryClass - Filling form for: {FirstName=2345, LastName=asf21v, Email=invalidemail, PhoneNumber=23adsfa, Room Type=Single Room, Number of Guests=1, Check in Date=8/10/25, Check Out Date=8/15/25, Price/night=1000, Free Pickup=YES, Guest Rating=Very Good, Location=City Center, Your Message=Enies lobby is a great arc, Validation=Invalid}
+23:09:05.196 [main] INFO  Utilities.ReusableFunctions - enterText(): '2345' entered in: First Name
+23:09:05.312 [main] INFO  Utilities.ReusableFunctions - enterText(): 'asf21v' entered in: Last Name
+23:09:05.471 [main] INFO  Utilities.ReusableFunctions - enterText(): 'invalidemail' entered in: Email
+23:09:05.629 [main] INFO  Utilities.ReusableFunctions - enterText(): '23adsfa' entered in: Phone
+23:09:05.735 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Single Room' in field.
+23:09:05.845 [main] INFO  Utilities.ReusableFunctions - enterText(): '1' entered in: Number of Guests
+23:09:05.979 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/10/25' entered in: Check-In Date
+23:09:06.062 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/15/25' entered in: Check-Out Date
+23:09:06.078 [main] INFO  Utilities.ReusableFunctions - chooseFromSlider(): '1000' set in: Price
+23:09:06.128 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Pickup Yes
+23:09:06.238 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Very Good' in field.
+23:09:06.326 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'City Center' in field.
+23:09:06.413 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Enies lobby is a great arc' entered in: Message
+23:09:06.482 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+23:09:06.505 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result First Name: 2345
+23:09:06.533 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Last Name: asf21v
+23:09:06.555 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Email: invalidemail
+23:09:06.580 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 23adsfa
+23:09:06.607 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Guest Count: 1
+23:09:06.632 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-In: 8/10/25
+23:09:06.657 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-Out: 8/15/25
+23:09:06.682 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Price: 1000
+23:09:06.712 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Rating: Very Good
+23:09:06.740 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Location: City Center
+23:09:06.770 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Message: Enies lobby is a great arc
+  ✔ When Fill the invalid data to Hotel Booking Form  # Stepdefinitions.DataDriven_HotelBookingSteps.fill_the_invalid_data_to_hotel_booking_form()
+23:09:06.772 [main] INFO  BaseClass.LibraryClass - Validating result table for: {FirstName=2345, LastName=asf21v, Email=invalidemail, PhoneNumber=23adsfa, Room Type=Single Room, Number of Guests=1, Check in Date=8/10/25, Check Out Date=8/15/25, Price/night=1000, Free Pickup=YES, Guest Rating=Very Good, Location=City Center, Your Message=Enies lobby is a great arc, Validation=Invalid}
+  ✘ Then Validate the Hotel result table              # Stepdefinitions.DataDriven_HotelBookingSteps.validate_the_hotel_result_table()
+        java.lang.AssertionError: The following asserts failed:
+        	BUG: Invalid email accepted expected [false] but found [true],
+        	BUG: Invalid email accepted expected [false] but found [true]
+        	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+        	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+        	at Stepdefinitions.DataDriven_HotelBookingSteps.validate_the_hotel_result_table(DataDriven_HotelBookingSteps.java:159)
+        	at ✽.Validate the Hotel result table(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/DataDriven_Features/HotelBooking.feature:11)
+23:09:07.690 [main] INFO  BaseClass.LibraryClass - Screenshot saved: E:\Projects\TestingProjects\EventManagementSystem_Selenium/target/screenshots/Testing Hotel Booking Form for Invalid Data_20250814_230907.png
+23:09:07.885 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:08:57 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Testing Ticket Booking Form with valid data&quot;, &quot;Data Driven Testing for Ticket Booking Form&quot;](3)" classname="TestRunner.DataDriven_TestRunner" time="45.044">
+    <system-out><![CDATA[
+Scenario: Testing Ticket Booking Form with valid data # file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/DataDriven_Features/TicketBooking.feature:3
+23:09:09.049 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+Navigated to: https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
+23:09:49.867 [main] INFO  BaseClass.LibraryClass - Application launched
+23:09:49.877 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+  ✔ Given Navigate to the Ticket Booking Page         # Stepdefinitions.DataDriven_TicketBookingSteps.navigate_to_the_ticket_booking_page()
+23:09:49.885 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:09:49.887 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:09:50.154 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Bhopal' entered in: From
+23:09:50.293 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Indore' entered in: To
+23:09:50.390 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Bhopal' entered in: Boarding Point
+23:09:50.470 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Indore' entered in: Dropping Point
+23:09:50.559 [main] INFO  Utilities.ReusableFunctions - enterText(): '7/22/25' entered in: Date
+23:09:50.634 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered '06.00AM' in field.
+23:09:50.707 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'AC Seater' in field.
+23:09:50.788 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Alice' entered in: Name
+23:09:50.893 [main] INFO  Utilities.ReusableFunctions - enterText(): '9876543210' entered in: Phone
+23:09:50.985 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Gender Female
+23:09:51.086 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'India' in field.
+23:09:51.167 [main] INFO  Utilities.ReusableFunctions - enterText(): 'MG Road' entered in: Address
+23:09:51.266 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+23:09:51.292 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result From: Bhopal
+23:09:51.312 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result To: Indore
+23:09:51.338 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Boarding: Bhopal
+23:09:51.354 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Dropping: Indore
+23:09:51.372 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Date: 7/22/25
+23:09:51.394 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Bus Type: AC Seater
+23:09:51.410 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Name: Alice
+23:09:51.425 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 9876543210
+23:09:51.441 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Country: India
+23:09:51.460 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Address: MG Road
+23:09:51.551 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Karnataka' entered in: From
+23:09:51.644 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Delhi' entered in: To
+23:09:51.731 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Karnataka' entered in: Boarding Point
+23:09:51.829 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Delhi' entered in: Dropping Point
+23:09:51.916 [main] INFO  Utilities.ReusableFunctions - enterText(): '7/22/25' entered in: Date
+23:09:52.021 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered '10.00PM' in field.
+23:09:52.111 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'AC Sleeper' in field.
+23:09:52.205 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Ramesh' entered in: Name
+23:09:52.288 [main] INFO  Utilities.ReusableFunctions - enterText(): '7439872570' entered in: Phone
+23:09:52.364 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Gender Male
+23:09:52.428 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'India' in field.
+23:09:52.518 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Kanpur Central' entered in: Address
+23:09:52.571 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+23:09:52.591 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result From: Karnataka
+23:09:52.604 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result To: Delhi
+23:09:52.620 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Boarding: Karnataka
+23:09:52.654 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Dropping: Delhi
+23:09:52.669 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Date: 7/22/25
+23:09:52.681 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Bus Type: AC Sleeper
+23:09:52.695 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Name: Ramesh
+23:09:52.710 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 7439872570
+23:09:52.724 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Country: India
+23:09:52.738 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Address: Kanpur Central
+  ✔ When Fill the data to Ticket Booking Form         # Stepdefinitions.DataDriven_TicketBookingSteps.fill_the_data_to_ticket_booking_form()
+  ✔ Then Validate the result table                    # Stepdefinitions.DataDriven_TicketBookingSteps.validate_the_result_table()
+23:09:52.934 [main] INFO  BaseClass.LibraryClass - Browser closed.
+]]></system-out>
+    <system-err><![CDATA[Aug 14, 2025 11:09:08 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+</testsuite>

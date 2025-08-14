@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="35" passed="32" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-14T22:58:45 IST" name="Suite" finished-at="2025-08-14T23:09:52 IST" duration-ms="667375">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.DataDriven_TestRunner@291caca8]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-08-14T22:58:45 IST" name="Test" finished-at="2025-08-14T23:08:46 IST" duration-ms="600803">
+      <class name="TestRunner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T22:58:45 IST" name="setUpClass" finished-at="2025-08-14T22:58:46 IST" duration-ms="549" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6722f81a]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T22:58:46 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T22:58:55 IST" duration-ms="9731" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Personal Information Fields with invalid data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Input Format Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T22:58:55 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T22:59:06 IST" duration-ms="10171" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Personal Information Fields with invalid data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Input Format Validation"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"css selector","selector":"#name\-error"}
+  (Session info: chrome=139.0.7258.127)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f319e55e740465aca32c3532f113d4bd, findElement {using=id, value=name-error}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.127, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\kumar\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50340}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50340/devtoo..., se:cdpVersion: 139.0.7258.127, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f319e55e740465aca32c3532f113d4bd]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#name\-error"}
+  (Session info: chrome=139.0.7258.127)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f319e55e740465aca32c3532f113d4bd, findElement {using=id, value=name-error}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.127, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\kumar\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50340}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50340/devtoo..., se:cdpVersion: 139.0.7258.127, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f319e55e740465aca32c3532f113d4bd
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy36.isDisplayed(Unknown Source)
+at Stepdefinitions.HotelBookingInputFormatSteps.user_enters_first_name_and_last_name(HotelBookingInputFormatSteps.java:53)
+at ✽.the user enters first name "123" and last name "456" are "invalid"(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:5)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T22:59:06 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T22:59:13 IST" duration-ms="7579" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check for valid and invalid phone number format"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Input Format Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T22:59:13 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T22:59:59 IST" duration-ms="45586" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check for valid and invalid phone number format"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Input Format Validation"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[BUG FOUND: The phone number error message element could not be found. The form likely submitted incorrectly.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: BUG FOUND: The phone number error message element could not be found. The form likely submitted incorrectly.
+at org.testng.Assert.fail(Assert.java:111)
+at Stepdefinitions.HotelBookingInputFormatSteps.the_phone_number_validation_should_be(HotelBookingInputFormatSteps.java:102)
+at ✽.the phone number validation should be "invalid"(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/Features/HotelBookingInputFormatValidation.feature:18)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T22:59:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:00:06 IST" duration-ms="7413" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate visibility of required fields on Hotel Booking page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Mandatory Field Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:00:06 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:00:48 IST" duration-ms="42248" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate visibility of required fields on Hotel Booking page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Mandatory Field Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:00:48 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:00:55 IST" duration-ms="6757" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate visibility of required fields on Hotel Booking page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Mandatory Field Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:00:55 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:01:37 IST" duration-ms="42166" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate visibility of required fields on Hotel Booking page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Mandatory Field Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:01:37 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:02:20 IST" duration-ms="42196" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate visibility of required fields on Hotel Booking page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Mandatory Field Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:02:20 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:02:26 IST" duration-ms="6712" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate visibility of required fields on Hotel Booking page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Mandatory Field Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:02:26 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:02:33 IST" duration-ms="6511" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate visibility of required fields on Hotel Booking page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Mandatory Field Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:02:33 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:02:39 IST" duration-ms="6466" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate visibility of required fields on Hotel Booking page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Mandatory Field Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:02:39 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:02:46 IST" duration-ms="6668" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate visibility of required fields on Hotel Booking page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Mandatory Field Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:02:46 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:02:53 IST" duration-ms="7534" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate visibility of required fields on Hotel Booking page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking – Mandatory Field Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:02:53 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:03:00 IST" duration-ms="6645" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:03:00 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:03:07 IST" duration-ms="6609" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:03:07 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:03:49 IST" duration-ms="42456" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:03:49 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:03:56 IST" duration-ms="6535" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:03:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:04:49 IST" duration-ms="53779" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:04:50 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:05:35 IST" duration-ms="44991" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:05:35 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:06:17 IST" duration-ms="42610" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:06:17 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:06:24 IST" duration-ms="6484" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:06:24 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:06:30 IST" duration-ms="6487" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:06:30 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:06:37 IST" duration-ms="6562" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:06:37 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:07:19 IST" duration-ms="42134" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:07:19 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:07:25 IST" duration-ms="6559" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:07:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:07:32 IST" duration-ms="6622" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if all fields are present on the Ticket Booking form"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:07:32 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:07:39 IST" duration-ms="7398" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate required Booking Fields with invalid or blank data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:07:39 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:07:47 IST" duration-ms="7241" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate required Booking Fields with invalid or blank data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:07:47 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:07:54 IST" duration-ms="7020" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate required Booking Fields with invalid or blank data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:07:54 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:08:38 IST" duration-ms="44149" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate required Booking Fields with invalid or blank data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:08:38 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:08:46 IST" duration-ms="8044" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate required Booking Fields with invalid or blank data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking – Field Validation and Data Format"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:TestRunner.TestRunner@1ce24091]" started-at="2025-08-14T23:08:46 IST" name="tearDownClass" finished-at="2025-08-14T23:08:46 IST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- TestRunner.TestRunner -->
+    </test> <!-- Test -->
+    <test started-at="2025-08-14T23:08:46 IST" name="DataDrivenTest" finished-at="2025-08-14T23:09:52 IST" duration-ms="66478">
+      <class name="TestRunner.DataDriven_TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:TestRunner.DataDriven_TestRunner@291caca8]" started-at="2025-08-14T23:08:46 IST" name="setUpClass" finished-at="2025-08-14T23:08:46 IST" duration-ms="53" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@4a9a0d9d]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.DataDriven_TestRunner@291caca8]" started-at="2025-08-14T23:08:46 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:08:56 IST" duration-ms="10405" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Testing Hotel Booking Form for Valid Data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Data Driven Testing for Hotel Booking Form"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.DataDriven_TestRunner@291caca8]" started-at="2025-08-14T23:08:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:09:07 IST" duration-ms="10950" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Testing Hotel Booking Form for Invalid Data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Data Driven Testing for Hotel Booking Form"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+BUG: Invalid email accepted expected [false] but found [true],
+BUG: Invalid email accepted expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+BUG: Invalid email accepted expected [false] but found [true],
+BUG: Invalid email accepted expected [false] but found [true]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at Stepdefinitions.DataDriven_HotelBookingSteps.validate_the_hotel_result_table(DataDriven_HotelBookingSteps.java:159)
+at ✽.Validate the Hotel result table(file:///E:/Projects/TestingProjects/EventManagementSystem_Selenium/src/test/resources/DataDriven_Features/HotelBooking.feature:11)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.DataDriven_TestRunner@291caca8]" started-at="2025-08-14T23:09:07 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-14T23:09:52 IST" duration-ms="45044" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Testing Ticket Booking Form with valid data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Data Driven Testing for Ticket Booking Form"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:TestRunner.DataDriven_TestRunner@291caca8]" started-at="2025-08-14T23:09:52 IST" name="tearDownClass" finished-at="2025-08-14T23:09:52 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- TestRunner.DataDriven_TestRunner -->
+    </test> <!-- DataDrivenTest -->
+  </suite> <!-- Suite -->
+</testng-results>
