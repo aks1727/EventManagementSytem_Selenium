@@ -1,0 +1,60 @@
+# Maven target directory
+/target/
+
+# Logs
+*.log
+/logs/
+/output.log
+
+# Test reports
+/test-output/
+/surefire-reports/
+/extent-reports/
+/allure-results/
+/allure-report/
+/reports/
+
+# Screenshots
+/screenshots/
+/screenshots/*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# Java class files
+*.class
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Drivers (optional - ignore if you don’t want them in repo)
+chromedriver.exe
+geckodriver.exe
+msedgedriver.exe
+chromedriver
+geckodriver
+msedgedriver
+
+# Environment files
+.env
+*.properties
+
+# Generated config files
+config/
